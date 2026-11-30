@@ -1,5 +1,14 @@
 [
  {
+  "data": "2026-11-30",
+  "ferramenta": "ChatGPT",
+  "palavra_chave": "VITRINE",
+  "link": "https://chatgpt.com",
+  "botao": "Abrir o ChatGPT",
+  "mensagem_dm": "Aqui está o prompt do site 👇\n\nCrie o site de uma página do meu negócio em um único arquivo HTML, com o CSS dentro, pronto para publicar. Negócio: [NOME], [o que você vende] em [CIDADE]. Inclua: topo com nome e frase de impacto, seção de serviços com preço a partir de, galeria com cards no lugar das fotos, espaço de depoimentos para eu preencher, botão de WhatsApp fixo e rodapé com endereço. Visual moderno e elegante, cores [suas cores], responsivo para celular.\n\nComo usar:\n1. Cola no ChatGPT trocando o que está entre colchetes.\n2. Baixa o arquivo HTML que ele gera e abre para conferir.\n3. Troca o número do WhatsApp e sobe na sua hospedagem.\n\nhttps://chatgpt.com\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+  "oferta": "Raio-X"
+ },
+ {
   "data": "2026-11-27",
   "ferramenta": "Gemini",
   "palavra_chave": "MASCOTE",

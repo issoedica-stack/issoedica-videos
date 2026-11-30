@@ -1,0 +1,80 @@
+{
+ "data": "2026-11-30",
+ "video": "2026-11-30.mp4",
+ "capa": "2026-11-30.capa.jpg",
+ "miniatura_youtube": "2026-11-30.yt.jpg",
+ "miniatura_texto": {
+  "contexto": "Seu site pronto",
+  "promessa": "SEM DESIGNER",
+  "cor": "verde"
+ },
+ "tema": "lima",
+ "musica_estilo": "pop house leve com piano brilhante e palmas, 120 bpm",
+ "ferramenta": "ChatGPT",
+ "recurso": "site de uma página em arquivo HTML único com pré-visualização, a partir de 1 prompt",
+ "palavra_chave": "VITRINE",
+ "link": "https://chatgpt.com",
+ "botao": "Abrir o ChatGPT",
+ "oferta": "Raio-X",
+ "gancho": "Designer cobra até R$ 2 mil num site desses. Esse saiu por zero.",
+ "gancho_formato": 7,
+ "narracao_embutida": true,
+ "sem_narracao": true,
+ "observacao": "ElevenLabs recusou a geração (assinatura com pagamento falho ou incompleto). Vídeo sem voz: texto na tela + música. narracao_embutida true para o n8n não sobrepor outra voz nem apagar a música.",
+ "voz": {
+  "provedor": "nenhum (ElevenLabs bloqueado por pagamento)",
+  "voice_id": "uWkCxjyU0RSbwgIGZ1dy",
+  "modelo": "eleven_v4"
+ },
+ "cenas_ia": {
+  "imagem": "Gemini Criar imagem 9:16 (2 fundos de miniatura: celular com bolo holográfico, escolhido; vitrine em janela de navegador)",
+  "video": "Gemini Veo 9:16: mãos de confeiteira rolando o site da confeitaria no celular (cold open e passo 3)",
+  "musica": "Gemini Criar música: A Steady Bloom (pop house instrumental)"
+ },
+ "pauta_origem": {
+  "autor": "@liam.vibecoder",
+  "link": "https://www.instagram.com/reel/DgI-q2vBRVt/",
+  "views": 330736
+ },
+ "narracao": [
+  {
+   "inicio": 0.0,
+   "texto": "Designer cobra até R$ 2 mil num site desses. Esse saiu por zero. (texto na tela, sem narração)"
+  },
+  {
+   "inicio": 3.2,
+   "texto": "Site completo da confeitaria: serviços, preços, galeria e WhatsApp"
+  },
+  {
+   "inicio": 7.4,
+   "texto": "1. Abre o ChatGPT (a conta grátis já serve)"
+  },
+  {
+   "inicio": 10.8,
+   "texto": "2. Cola este prompt (te mando ele no direct)"
+  },
+  {
+   "inicio": 15.8,
+   "texto": "Sai 1 arquivo HTML pronto para publicar"
+  },
+  {
+   "inicio": 19.0,
+   "texto": "Já abre funcionando, responsivo para celular"
+  },
+  {
+   "inicio": 22.4,
+   "texto": "3. Sobe na hospedagem e manda o link pro cliente"
+  },
+  {
+   "inicio": 25.8,
+   "texto": "Comenta VITRINE que eu te mando o prompt no direct. Segue o @issoedica para mais dicas de IA"
+  }
+ ],
+ "mensagem_dm": "Aqui está o prompt do site 👇\n\nCrie o site de uma página do meu negócio em um único arquivo HTML, com o CSS dentro, pronto para publicar. Negócio: [NOME], [o que você vende] em [CIDADE]. Inclua: topo com nome e frase de impacto, seção de serviços com preço a partir de, galeria com cards no lugar das fotos, espaço de depoimentos para eu preencher, botão de WhatsApp fixo e rodapé com endereço. Visual moderno e elegante, cores [suas cores], responsivo para celular.\n\nComo usar:\n1. Cola no ChatGPT trocando o que está entre colchetes.\n2. Baixa o arquivo HTML que ele gera e abre para conferir.\n3. Troca o número do WhatsApp e sobe na sua hospedagem.\n\nhttps://chatgpt.com\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_instagram": "Seu negócio sem site em pleno 2026? Isso resolve em 1 prompt.\nO ChatGPT monta a página com serviços, preços, galeria e botão de WhatsApp.\nVocê baixa um arquivo só e sobe na hospedagem, sem pagar designer.\n💬 Comenta VITRINE que eu te mando o prompt completo no direct\n\n#issoedica #chatgpt #sitecomia #inteligenciaartificial #empreendedorismo",
+ "titulo_youtube": "Site da sua loja com 1 prompt no ChatGPT (sem designer) #shorts",
+ "descricao_youtube": "Como criar o site de uma página do seu negócio com o ChatGPT, em um único arquivo HTML pronto para publicar.\n\nPassos:\n1. Abre o ChatGPT (a conta grátis serve).\n2. Cola o prompt abaixo trocando o que está entre colchetes.\n3. Baixa o arquivo HTML, troca o número do WhatsApp e sobe na sua hospedagem.\n\nPrompt:\nCrie o site de uma página do meu negócio em um único arquivo HTML, com o CSS dentro, pronto para publicar. Negócio: [NOME], [o que você vende] em [CIDADE]. Inclua: topo com nome e frase de impacto, seção de serviços com preço a partir de, galeria com cards no lugar das fotos, espaço de depoimentos para eu preencher, botão de WhatsApp fixo e rodapé com endereço. Visual moderno e elegante, cores [suas cores], responsivo para celular.\n\n🔗 ChatGPT: https://chatgpt.com",
+ "legenda_facebook": "Site para pequeno negócio com ChatGPT 👇\n\nCola este prompt no ChatGPT:\nCrie o site de uma página do meu negócio em um único arquivo HTML, com o CSS dentro, pronto para publicar. Negócio: [NOME], [o que você vende] em [CIDADE]. Inclua: topo com nome e frase de impacto, seção de serviços com preço a partir de, galeria com cards no lugar das fotos, espaço de depoimentos para eu preencher, botão de WhatsApp fixo e rodapé com endereço. Visual moderno e elegante, cores [suas cores], responsivo para celular.\n\nEle entrega um arquivo HTML pronto: é só trocar o WhatsApp e publicar.\n\nSiga a página para mais dicas de IA. Compartilhe com quem tem negócio sem site. Comente \"IA\" se quer mais prompts.\nGrupo VIP gratuito: https://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_tiktok": "Site do seu negócio com 1 prompt no ChatGPT, sem designer. Prompt completo no Instagram @issoedica #chatgpt #ia #empreendedor",
+ "texto_grupo_vip": "*Site do seu negócio com 1 prompt no ChatGPT* 🎂💻\n\nTestei aqui com uma confeitaria e saiu uma página completa: serviços com preço, galeria, depoimentos e botão de WhatsApp.\n\n*Passo a passo:*\n1. Abre o ChatGPT (conta grátis serve).\n2. Cola o prompt abaixo trocando o que está entre colchetes.\n3. Baixa o arquivo HTML, troca o número do WhatsApp e sobe na sua hospedagem.\n\n*Prompt:*\nCrie o site de uma página do meu negócio em um único arquivo HTML, com o CSS dentro, pronto para publicar. Negócio: [NOME], [o que você vende] em [CIDADE]. Inclua: topo com nome e frase de impacto, seção de serviços com preço a partir de, galeria com cards no lugar das fotos, espaço de depoimentos para eu preencher, botão de WhatsApp fixo e rodapé com endereço. Visual moderno e elegante, cores [suas cores], responsivo para celular.\n\n🔗 https://chatgpt.com"
+}

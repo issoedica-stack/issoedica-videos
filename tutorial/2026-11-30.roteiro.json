@@ -1,0 +1,19 @@
+{
+ "titulo": "ChatGPT: site completo da sua confeitaria com 1 prompt",
+ "tema": "lima",
+ "musica": "musica.mp3",
+ "musica_db": -12,
+ "hook": [["Designer","cobra","até","R$","2","mil"],["esse","saiu","por","zero"]],
+ "hook_hl": ["zero"],
+ "cta": {"pre":"Comenta","kw":"VITRINE","pos":"que eu te mando o prompt\nno direct\nSegue o @issoedica para\nmais dicas de IA"},
+ "scenes": [
+  {"type":"media","d":3.2,"video":"veo.mp4","vstart":2.0,"z0":1.0,"z1":1.07,"focus":[0.55,0.45],"stamp":"SITE PRONTO","flash":true},
+  {"type":"media","d":4.2,"video":"site_scroll.mp4","vstart":0.0,"z0":1.0,"z1":1.0,"focus":[0.5,0.5],"cap":"Site completo da confeitaria","sub":"serviços, preços, galeria e WhatsApp"},
+  {"d":3.4,"imgs":["s_prompt.jpg"],"b0":[260,100,1070,400],"b1":[285,160,1050,380],"blur":[[0,555,52,605]],"cap":"1. Abre o ChatGPT","sub":"(a conta grátis já serve)","hl":[285,170,1050,372]},
+  {"type":"prompt","d":5.0,"app":"chatgpt.com","text":"Crie o site de uma página da minha confeitaria em um único arquivo HTML: topo com frase de impacto, serviços com preço, galeria, depoimentos e botão de WhatsApp. Cores rosa e creme.","tap":true,"cap":"2. Cola este prompt","sub":"(te mando ele no direct)"},
+  {"d":3.2,"imgs":["s_file.jpg"],"b0":[260,120,1070,420],"b1":[283,150,1050,275],"blur":[[0,555,52,605]],"cap":"Sai 1 arquivo HTML","sub":"pronto para publicar","hl":[283,156,1050,268],"flash":true,"ding":0.4},
+  {"d":3.4,"imgs":["s_preview.jpg"],"b0":[553,52,1280,609],"b1":[560,240,1100,609],"blur":[[0,555,52,605]],"cap":"Já abre funcionando","sub":"responsivo para celular"},
+  {"type":"media","d":3.4,"video":"veo.mp4","vstart":6.0,"z0":1.04,"z1":1.0,"focus":[0.55,0.45],"cap":"3. Sobe na hospedagem","sub":"e manda o link pro cliente"},
+  {"type":"cta","d":5.6,"flash":true}
+ ]
+}
