@@ -1,0 +1,13 @@
+{"titulo": "Manychat: mensagem automática de boas-vindas para cada seguidor novo", "tema": "magenta", "musica": "/tmp/repo/motor/trilhas/chill-house-2026-11-18.mp3", "musica_db": -26,
+"hook": [["Seguidor", "novo"], ["ganha", "um", "oi"]], "hook_hl": ["oi"],
+"cta": {"pre": "Comenta", "kw": "AUTOMAÇÃO", "pos": "que eu te mando o link\ncom o 1º mês grátis\nSegue o @issoedica"},
+"scenes": [
+{"type": "kinetic", "d": 3.2, "lines": [["Quem vende", 0.1, [245, 246, 250], 92], ["pelo Instagram:", 0.6, [245, 246, 250], 86], ["seguidor novo ganha", 1.2, [245, 246, 250], 80], ["um oi na hora", 1.8, [255, 212, 0], 94]]},
+{"d": 2.4, "imgs": ["screenshot-1796046080619-2.jpg"], "blur": [[650, 86, 790, 124], [0, 0, 1280, 92]], "b0": [600, 92, 960, 640], "b1": [670, 370, 915, 575], "stamp": "O RESULTADO:", "flash": true},
+{"d": 2.8, "imgs": ["screenshot-1796046080620-3.jpg"], "blur": [[650, 180, 690, 595], [858, 235, 902, 595], [0, 0, 1280, 92]], "b0": [600, 92, 960, 640], "b1": [640, 160, 915, 240], "cap": "1. Alguém te segue", "sub": "no Instagram", "hl": [648, 176, 902, 224]},
+{"d": 2.6, "imgs": ["screenshot-1796046080620-3.jpg"], "blur": [[650, 180, 690, 595], [858, 235, 902, 595], [0, 0, 1280, 92]], "b0": [90, 92, 400, 660], "b1": [100, 120, 380, 235], "cap": "2. Ativa no Manychat", "sub": "boas-vindas a novos seguidores", "hl": [112, 137, 358, 218], "tap": [210, 175]},
+{"d": 2.6, "imgs": ["screenshot-1796046080619-2.jpg"], "blur": [[650, 86, 790, 124], [0, 0, 1280, 92]], "b0": [600, 92, 960, 640], "b1": [680, 380, 910, 570], "cap": "3. Escreve o seu oi", "sub": "com brinde ou oferta", "hl": [695, 390, 895, 558], "ding": 0.9},
+{"d": 2.4, "imgs": ["screenshot-1796046093155-7.jpg"], "blur": [[498, 162, 532, 198], [1020, 140, 1065, 225], [0, 0, 1280, 92], [0, 630, 1280, 665]], "b0": [60, 95, 470, 420], "b1": [80, 130, 440, 400], "cap": "Teste grátis", "sub": "sem cartão de crédito", "hl": [174, 160, 342, 202]},
+{"type": "compare", "d": 2.6, "a_label": "Na mão:", "a": "você esquece", "b_label": "Com o Manychat:", "b": "todo seguidor"},
+{"type": "cta", "d": 3.6, "flash": true}
+]}
