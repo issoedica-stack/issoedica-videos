@@ -1,0 +1,82 @@
+{
+ "data": "2026-12-01",
+ "video": "2026-12-01.mp4",
+ "capa": "2026-12-01.capa.jpg",
+ "miniatura_youtube": "2026-12-01.yt.jpg",
+ "miniatura_texto": {
+  "contexto": "Encomendas de Natal",
+  "promessa": "1 PROMPT",
+  "cor": "rosa"
+ },
+ "tema": "editorial",
+ "musica_estilo": "nu-disco festivo de fim de ano com sininhos sutis, 118 bpm",
+ "ferramenta": "ChatGPT",
+ "palavra_chave": "ENCOMENDA",
+ "link": "https://chatgpt.com",
+ "botao": "Abrir o ChatGPT",
+ "oferta": "Raio-X",
+ "gancho": "Encomenda de Natal ainda no caderno?",
+ "gancho_formato": 2,
+ "narracao_embutida": true,
+ "voz": {
+  "provedor": "nenhum (ElevenLabs bloqueado por pagamento: failed or incomplete payment)",
+  "voice_id": "uWkCxjyU0RSbwgIGZ1dy",
+  "modelo": "eleven_v4"
+ },
+ "cenas_ia": {
+  "imagem": "Gemini Criar imagem 9:16 (2 fundos de miniatura: caixa de presente com planilha holográfica, escolhido; tablet com panetones)",
+  "video": "Gemini Veo 9:16: confeiteira fictícia fechando caixas de encomenda de Natal (cold open e cena final)",
+  "musica": "Gemini Criar música: Velvet Bows and Gold (nu-disco instrumental)"
+ },
+ "pauta_origem": {
+  "autor": "@shiftandsave_",
+  "link": "https://www.instagram.com/reel/DgObLA2zvlJ/",
+  "views": 391612,
+  "obs": "pauta INT Excel AutoAjuste adaptada: Excel web e Canva sem login no Chrome; virou planilha completa gerada no ChatGPT"
+ },
+ "narracao": [
+  {
+   "inicio": 0.0,
+   "texto": "Encomenda de Natal ainda no caderno? (texto na tela, sem narração)"
+  },
+  {
+   "inicio": 3.4,
+   "texto": "Total, saldo e gráfico: saiu de 1 mensagem no ChatGPT"
+  },
+  {
+   "inicio": 7.0,
+   "texto": "1. Abre o ChatGPT (a conta grátis já serve)"
+  },
+  {
+   "inicio": 9.8,
+   "texto": "2. Cola este prompt (te mando ele no direct)"
+  },
+  {
+   "inicio": 14.8,
+   "texto": "Cada pedido organizado, com filtro em cada coluna"
+  },
+  {
+   "inicio": 18.0,
+   "texto": "Saldo calculado sozinho e status colorido"
+  },
+  {
+   "inicio": 21.4,
+   "texto": "3. Baixa em Excel, abre até no celular"
+  },
+  {
+   "inicio": 24.0,
+   "texto": "Natal sem pedido perdido: sinal e saldo sob controle"
+  },
+  {
+   "inicio": 27.0,
+   "texto": "Comenta ENCOMENDA que eu te mando o prompt no direct. Segue o @issoedica para mais dicas de IA"
+  }
+ ],
+ "mensagem_dm": "Aqui está o prompt da planilha de encomendas de Natal 🎄\n\n1. Abre o ChatGPT (chatgpt.com)\n2. Cola o prompt (troque confeitaria pelo seu negócio):\n\n\"Crie uma planilha em Excel (.xlsx) pronta para baixar, para controlar as encomendas de Natal da minha confeitaria. Colunas: Cliente, WhatsApp, Produto, Quantidade, Valor unitário, Total (com fórmula), Sinal pago, Saldo a receber (com fórmula), Data de entrega, Status (lista: A produzir, Pronto, Entregue). Preencha 8 linhas de exemplo, cabeçalho colorido, colunas ajustadas ao texto, filtro ativado, formatação em reais e uma aba Resumo com total vendido, total a receber e encomendas por dia de entrega. Grave também os valores calculados para abrir preenchida.\"\n\n3. Clica em baixar e abre no Excel ou no Planilhas Google.\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_instagram": "Dezembro chegou e o caderno de pedidos já não dá conta? 🎄\nA IA monta sua planilha de encomendas com total, sinal e saldo a receber calculados sozinhos.\nAinda vem com aba de resumo e gráfico de entregas por dia, pronta para baixar em Excel.\n💬 Comenta ENCOMENDA que eu te mando o prompt completo no direct\n\n#issoedica #chatgpt #planilha #confeitaria #empreendedorismo",
+ "titulo_youtube": "Planilha de encomendas de Natal com 1 prompt no ChatGPT #shorts",
+ "descricao_youtube": "Como criar uma planilha de encomendas de Natal pronta em Excel usando o ChatGPT (funciona na conta grátis).\n\nPasso a passo:\n1. Abre o ChatGPT\n2. Cola o prompt abaixo (troque confeitaria pelo seu negócio)\n3. Baixa o arquivo .xlsx e abre no Excel ou no Planilhas Google\n\nPrompt:\nCrie uma planilha em Excel (.xlsx) pronta para baixar, para controlar as encomendas de Natal da minha confeitaria. Colunas: Cliente, WhatsApp, Produto, Quantidade, Valor unitário, Total (com fórmula), Sinal pago, Saldo a receber (com fórmula), Data de entrega, Status (lista: A produzir, Pronto, Entregue). Preencha 8 linhas de exemplo, cabeçalho colorido, colunas ajustadas ao texto, filtro ativado, formatação em reais e uma aba Resumo com total vendido, total a receber e encomendas por dia de entrega. Grave também os valores calculados para abrir preenchida.\n\n🔗 ChatGPT: https://chatgpt.com",
+ "legenda_facebook": "Planilha de encomendas de Natal com ChatGPT 👇\n\nPrompt para copiar:\nCrie uma planilha em Excel (.xlsx) pronta para baixar, para controlar as encomendas de Natal da minha confeitaria. Colunas: Cliente, WhatsApp, Produto, Quantidade, Valor unitário, Total (com fórmula), Sinal pago, Saldo a receber (com fórmula), Data de entrega, Status (lista: A produzir, Pronto, Entregue). Preencha 8 linhas de exemplo, cabeçalho colorido, colunas ajustadas ao texto, filtro ativado, formatação em reais e uma aba Resumo com total vendido, total a receber e encomendas por dia de entrega. Grave também os valores calculados para abrir preenchida.\n\nSiga a página para mais dicas de IA, compartilhe com quem vende encomenda no fim de ano e comente \"IA\" para receber mais prompts.\nGrupo VIP gratuito no WhatsApp: https://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_tiktok": "Planilha de encomendas de Natal pronta com 1 prompt no ChatGPT. Prompt completo no Instagram @issoedica #chatgpt #planilha #natal",
+ "texto_grupo_vip": "*🎄 Planilha de encomendas de Natal com o ChatGPT*\n\nTotal, sinal, saldo a receber e status de cada pedido, calculados sozinhos, com aba de resumo e gráfico.\n\n*1.* Abre o ChatGPT: https://chatgpt.com\n*2.* Cola o prompt abaixo (troque confeitaria pelo seu negócio)\n*3.* Baixa o .xlsx e abre no Excel ou no Planilhas Google\n\n*Prompt:*\nCrie uma planilha em Excel (.xlsx) pronta para baixar, para controlar as encomendas de Natal da minha confeitaria. Colunas: Cliente, WhatsApp, Produto, Quantidade, Valor unitário, Total (com fórmula), Sinal pago, Saldo a receber (com fórmula), Data de entrega, Status (lista: A produzir, Pronto, Entregue). Preencha 8 linhas de exemplo, cabeçalho colorido, colunas ajustadas ao texto, filtro ativado, formatação em reais e uma aba Resumo com total vendido, total a receber e encomendas por dia de entrega. Grave também os valores calculados para abrir preenchida."
+}

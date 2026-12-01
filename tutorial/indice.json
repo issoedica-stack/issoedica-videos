@@ -1,5 +1,14 @@
 [
  {
+  "data": "2026-12-01",
+  "ferramenta": "ChatGPT",
+  "palavra_chave": "ENCOMENDA",
+  "link": "https://chatgpt.com",
+  "botao": "Abrir o ChatGPT",
+  "mensagem_dm": "Aqui está o prompt da planilha de encomendas de Natal 🎄\n\n1. Abre o ChatGPT (chatgpt.com)\n2. Cola o prompt (troque confeitaria pelo seu negócio):\n\n\"Crie uma planilha em Excel (.xlsx) pronta para baixar, para controlar as encomendas de Natal da minha confeitaria. Colunas: Cliente, WhatsApp, Produto, Quantidade, Valor unitário, Total (com fórmula), Sinal pago, Saldo a receber (com fórmula), Data de entrega, Status (lista: A produzir, Pronto, Entregue). Preencha 8 linhas de exemplo, cabeçalho colorido, colunas ajustadas ao texto, filtro ativado, formatação em reais e uma aba Resumo com total vendido, total a receber e encomendas por dia de entrega. Grave também os valores calculados para abrir preenchida.\"\n\n3. Clica em baixar e abre no Excel ou no Planilhas Google.\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+  "oferta": "Raio-X"
+ },
+ {
   "data": "2026-11-30",
   "ferramenta": "ChatGPT",
   "palavra_chave": "VITRINE",

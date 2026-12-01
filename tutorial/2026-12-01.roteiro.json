@@ -1,0 +1,209 @@
+{
+ "titulo": "ChatGPT: planilha de encomendas de Natal pronta em Excel com 1 prompt",
+ "tema": "editorial",
+ "musica": "musica.mp3",
+ "musica_db": -7,
+ "hook": [
+  [
+   "Encomenda",
+   "de",
+   "Natal",
+   "ainda"
+  ],
+  [
+   "no",
+   "caderno?"
+  ]
+ ],
+ "hook_hl": [
+  "caderno?"
+ ],
+ "cta": {
+  "pre": "Comenta",
+  "kw": "ENCOMENDA",
+  "pos": "que eu te mando o prompt\nno direct\nSegue o @issoedica para\nmais dicas de IA"
+ },
+ "scenes": [
+  {
+   "type": "media",
+   "d": 3.4,
+   "video": "veo.mp4",
+   "vstart": 4.0,
+   "z0": 1.0,
+   "z1": 1.07,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "stamp": "PEDIDOS EM DIA",
+   "flash": true
+  },
+  {
+   "d": 3.6,
+   "imgs": [
+    "s_resumo.jpg"
+   ],
+   "b0": [
+    52,
+    90,
+    1180,
+    450
+   ],
+   "b1": [
+    90,
+    170,
+    560,
+    365
+   ],
+   "cap": "Total, saldo e gráfico",
+   "sub": "saiu de 1 mensagem no ChatGPT",
+   "hl": [
+    92,
+    177,
+    500,
+    217
+   ],
+   "flash": true,
+   "ding": 0.5
+  },
+  {
+   "d": 2.8,
+   "imgs": [
+    "s_home.jpg"
+   ],
+   "b0": [
+    260,
+    180,
+    1070,
+    350
+   ],
+   "b1": [
+    284,
+    272,
+    1050,
+    338
+   ],
+   "blur": [
+    [
+     0,
+     555,
+     52,
+     605
+    ]
+   ],
+   "cap": "1. Abre o ChatGPT",
+   "sub": "(a conta grátis já serve)",
+   "hl": [
+    284,
+    280,
+    1050,
+    330
+   ]
+  },
+  {
+   "type": "prompt",
+   "d": 5.0,
+   "app": "chatgpt.com",
+   "text": "Crie uma planilha em Excel para controlar as encomendas de Natal da minha confeitaria: cliente, produto, total, sinal pago, saldo a receber, data de entrega e status, com aba de resumo.",
+   "tap": true,
+   "cap": "2. Cola este prompt",
+   "sub": "(te mando ele no direct)"
+  },
+  {
+   "d": 3.2,
+   "imgs": [
+    "s_plan_a.jpg"
+   ],
+   "b0": [
+    52,
+    90,
+    1280,
+    330
+   ],
+   "b1": [
+    92,
+    115,
+    620,
+    315
+   ],
+   "cap": "Cada pedido organizado",
+   "sub": "com filtro em cada coluna"
+  },
+  {
+   "d": 3.4,
+   "imgs": [
+    "s_plan_b.jpg"
+   ],
+   "b0": [
+    90,
+    110,
+    1105,
+    320
+   ],
+   "b1": [
+    680,
+    115,
+    1105,
+    315
+   ],
+   "cap": "Saldo calculado sozinho",
+   "sub": "e status colorido",
+   "hl": [
+    682,
+    155,
+    840,
+    315
+   ]
+  },
+  {
+   "d": 2.6,
+   "imgs": [
+    "s_baixar.jpg"
+   ],
+   "b0": [
+    600,
+    0,
+    1280,
+    330
+   ],
+   "b1": [
+    820,
+    0,
+    1120,
+    200
+   ],
+   "cap": "3. Baixa em Excel",
+   "sub": "abre até no celular",
+   "hl": [
+    950,
+    8,
+    992,
+    46
+   ],
+   "tap": [
+    970,
+    27
+   ]
+  },
+  {
+   "type": "media",
+   "d": 3.0,
+   "video": "veo.mp4",
+   "vstart": 7.0,
+   "z0": 1.04,
+   "z1": 1.0,
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "cap": "Natal sem pedido perdido",
+   "sub": "sinal e saldo sob controle"
+  },
+  {
+   "type": "cta",
+   "d": 5.2,
+   "flash": true
+  }
+ ],
+ "loudnorm_final": -14
+}
