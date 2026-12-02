@@ -1,0 +1,13 @@
+{"titulo": "Submagic: 10 ideias de vídeo para o seu nicho com o gerador grátis", "tema": "oceano", "musica": "/tmp/repo/motor/trilhas/deep-house-melodico-2026-11-19.mp3", "musica_db": -26,
+"hook": [["Dez", "ideias", "de", "Reel"], ["em", "dez", "segundos"]], "hook_hl": ["dez", "segundos"],
+"cta": {"pre": "Comenta", "kw": "SUBMAGIC", "pos": "que eu te mando o link\ndo gerador grátis\nSegue o @issoedica"},
+"scenes": [
+{"type": "kinetic", "d": 3.0, "lines": [["Dez ideias de Reel", 0.1, [245, 246, 250], 86], ["de Natal", 0.6, [245, 246, 250], 92], ["em dez segundos", 1.2, [255, 212, 0], 94], ["de graça", 1.8, [245, 246, 250], 84]]},
+{"d": 2.4, "imgs": ["screenshot-1796218850537-5.jpg"], "b0": [313, 62, 953, 665], "b1": [313, 62, 953, 410], "stamp": "O RESULTADO:", "flash": true},
+{"d": 2.8, "imgs": ["screenshot-1796218799751-0.jpg"], "b0": [0, 60, 1280, 665], "b1": [170, 140, 1110, 560], "cap": "1. Abre o gerador grátis", "sub": "de ideias do Submagic", "hl": [180, 155, 1085, 215]},
+{"d": 2.6, "imgs": ["screenshot-1796218825801-3.jpg"], "b0": [313, 62, 953, 545], "b1": [313, 165, 953, 445], "cap": "2. Escreve nicho e tema", "sub": "ex.: confeitaria, Natal", "hl": [341, 204, 924, 241]},
+{"d": 2.6, "imgs": ["screenshot-1796218825801-3.jpg"], "b0": [313, 62, 953, 545], "b1": [313, 330, 953, 545], "cap": "3. Clica em gerar", "hl": [341, 466, 563, 510], "tap": [452, 488]},
+{"d": 2.4, "imgs": ["screenshot-1796218850538-7.jpg"], "b0": [313, 62, 953, 510], "b1": [313, 260, 953, 505], "cap": "10 ideias prontas", "sub": "em português, pra gravar", "hl": [313, 345, 953, 500], "ding": 0.9},
+{"type": "compare", "d": 2.6, "a_label": "Pensando sozinho:", "a": "1 tarde", "b_label": "No Submagic:", "b": "segundos"},
+{"type": "cta", "d": 3.6, "flash": true}
+]}
