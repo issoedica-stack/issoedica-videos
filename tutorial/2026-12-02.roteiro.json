@@ -1,0 +1,213 @@
+{
+ "titulo": "Google Planilhas: árvore de Natal que pisca com 1 fórmula",
+ "tema": "neon",
+ "musica": "musica.mp3",
+ "musica_db": -7,
+ "hook": [
+  [
+   "Essa",
+   "árvore",
+   "que",
+   "pisca"
+  ],
+  [
+   "é",
+   "1",
+   "fórmula"
+  ]
+ ],
+ "hook_hl": [
+  "fórmula"
+ ],
+ "cta": {
+  "pre": "Comenta",
+  "kw": "ARVORE",
+  "pos": "que eu te mando a fórmula\nno direct\nSegue o @issoedica para\nmais dicas de IA"
+ },
+ "scenes": [
+  {
+   "type": "media",
+   "d": 3.4,
+   "video": "veo.mp4",
+   "vstart": 5.5,
+   "z0": 1.0,
+   "z1": 1.07,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "stamp": "LUZES DE NATAL",
+   "flash": true
+  },
+  {
+   "d": 3.4,
+   "imgs": [
+    "s_a1.jpg"
+   ],
+   "b0": [
+    0,
+    140,
+    900,
+    560
+   ],
+   "b1": [
+    50,
+    165,
+    840,
+    535
+   ],
+   "cap": "É uma planilha",
+   "sub": "com 1 fórmula só",
+   "flash": true,
+   "ding": 0.5
+  },
+  {
+   "d": 2.8,
+   "imgs": [
+    "s_largura.jpg"
+   ],
+   "b0": [
+    300,
+    100,
+    1000,
+    450
+   ],
+   "b1": [
+    420,
+    170,
+    860,
+    420
+   ],
+   "cap": "1. Colunas estreitas",
+   "sub": "de A até X, 26 pixels",
+   "hl": [
+    450,
+    275,
+    620,
+    310
+   ]
+  },
+  {
+   "d": 3.4,
+   "imgs": [
+    "s_formula.jpg"
+   ],
+   "b0": [
+    0,
+    100,
+    820,
+    320
+   ],
+   "b1": [
+    0,
+    110,
+    600,
+    215
+   ],
+   "cap": "2. Cola a fórmula na A1",
+   "sub": "(te mando no direct)",
+   "hl": [
+    130,
+    116,
+    600,
+    138
+   ]
+  },
+  {
+   "d": 2.6,
+   "imgs": [
+    "s_arvore100.jpg"
+   ],
+   "b0": [
+    0,
+    140,
+    900,
+    470
+   ],
+   "b1": [
+    40,
+    160,
+    700,
+    470
+   ],
+   "cap": "A árvore aparece",
+   "sub": "cada bolinha sorteada"
+  },
+  {
+   "d": 3.0,
+   "imgs": [
+    "s_calc_ok.jpg"
+   ],
+   "b0": [
+    280,
+    40,
+    1000,
+    520
+   ],
+   "b1": [
+    290,
+    280,
+    820,
+    420
+   ],
+   "cap": "3. Cálculo a cada minuto",
+   "sub": "Arquivo > Configurações",
+   "hl": [
+    310,
+    330,
+    513,
+    366
+   ],
+   "tap": [
+    410,
+    348
+   ]
+  },
+  {
+   "d": 3.0,
+   "imgs": [
+    "s_a2.jpg",
+    "s_a3.jpg",
+    "s_a1.jpg",
+    "s_a2.jpg",
+    "s_a3.jpg"
+   ],
+   "b0": [
+    60,
+    165,
+    830,
+    535
+   ],
+   "b1": [
+    250,
+    170,
+    650,
+    500
+   ],
+   "cap": "As luzes trocam sozinhas",
+   "sub": "grátis no Google Planilhas",
+   "flash": true,
+   "ding": 0.3
+  },
+  {
+   "type": "media",
+   "d": 2.8,
+   "video": "veo.mp4",
+   "vstart": 1.0,
+   "z0": 1.04,
+   "z1": 1.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cap": "Na tela da loja",
+   "sub": "ou de cartão pro cliente"
+  },
+  {
+   "type": "cta",
+   "d": 5.0,
+   "flash": true
+  }
+ ],
+ "loudnorm_final": -14
+}

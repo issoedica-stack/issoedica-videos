@@ -1,5 +1,14 @@
 [
  {
+  "data": "2026-12-02",
+  "ferramenta": "Google Planilhas",
+  "palavra_chave": "ARVORE",
+  "link": "https://sheets.new",
+  "botao": "Abrir o Planilhas",
+  "mensagem_dm": "Aqui está a fórmula da árvore de Natal que pisca 🎄\n\n1. Abre uma planilha nova (sheets.new) e deixa as colunas A até X com 26 pixels\n2. Cola na célula A1:\n=MAKEARRAY(14;23;LAMBDA(y;x;SE(y=1;SE(x=12;\"⭐\";\"\");SE(y<=12;SE(ABS(x-12)<y;ESCOLHER(ALEATÓRIOENTRE(1;7);\"🔴\";\"🟡\";\"🔵\";\"🟢\";\"🟢\";\"🟢\";\"🟢\");\"\");SE(ABS(x-12)<=1;\"🟫\";\"\")))))\n3. Arquivo > Configurações > Cálculo > Recálculo: \"Ao alterar e a cada minuto\"\n\nPronto: as luzes trocam sozinhas. Dica: deixa o zoom em 125% e põe na tela da loja.\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+  "oferta": "Raio-X"
+ },
+ {
   "data": "2026-12-01",
   "ferramenta": "ChatGPT",
   "palavra_chave": "ENCOMENDA",

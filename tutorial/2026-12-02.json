@@ -1,0 +1,82 @@
+{
+ "data": "2026-12-02",
+ "video": "2026-12-02.mp4",
+ "capa": "2026-12-02.capa.jpg",
+ "miniatura_youtube": "2026-12-02.yt.jpg",
+ "miniatura_texto": {
+  "contexto": "Planilha de Natal",
+  "promessa": "QUE PISCA",
+  "cor": "ciano"
+ },
+ "tema": "neon",
+ "musica_estilo": "lo-fi house natalino com piano de caixinha de música, 112 bpm",
+ "ferramenta": "Google Planilhas",
+ "palavra_chave": "ARVORE",
+ "link": "https://sheets.new",
+ "botao": "Abrir o Planilhas",
+ "oferta": "Raio-X",
+ "gancho": "Essa árvore que pisca é 1 fórmula",
+ "gancho_formato": 1,
+ "narracao_embutida": true,
+ "voz": {
+  "provedor": "nenhum (ElevenLabs bloqueado por pagamento: failed or incomplete payment)",
+  "voice_id": "uWkCxjyU0RSbwgIGZ1dy",
+  "modelo": "eleven_v4"
+ },
+ "cenas_ia": {
+  "imagem": "Gemini Criar imagem 9:16 (2 fundos de miniatura: árvore holográfica de células, escolhida; notebook projetando a árvore)",
+  "video": "Gemini Veo 9:16: notebook num balcão de loja de Natal com árvore de planilha piscando (cold open e cena final)",
+  "musica": "Gemini Criar música: Tinsel on the Window (lo-fi house natalino, instrumental)"
+ },
+ "pauta_origem": {
+  "autor": "@powerexcellab",
+  "link": "https://www.instagram.com/reel/DgXTWFOis7v/",
+  "views": 6993112,
+  "obs": "pauta INT árvore de Natal no Excel; refeita no Google Planilhas com 1 fórmula (MAKEARRAY + emojis), sem formatação condicional"
+ },
+ "narracao": [
+  {
+   "inicio": 0.0,
+   "texto": "Essa árvore que pisca é 1 fórmula (texto na tela, sem narração: ElevenLabs bloqueado por pagamento)"
+  },
+  {
+   "inicio": 3.4,
+   "texto": "É uma planilha, com 1 fórmula só"
+  },
+  {
+   "inicio": 6.8,
+   "texto": "1. Colunas estreitas: de A até X, 26 pixels"
+  },
+  {
+   "inicio": 9.6,
+   "texto": "2. Cola a fórmula na A1 (te mando no direct)"
+  },
+  {
+   "inicio": 13.0,
+   "texto": "A árvore aparece: cada bolinha sorteada"
+  },
+  {
+   "inicio": 15.6,
+   "texto": "3. Cálculo a cada minuto: Arquivo > Configurações"
+  },
+  {
+   "inicio": 18.6,
+   "texto": "As luzes trocam sozinhas, grátis no Google Planilhas"
+  },
+  {
+   "inicio": 21.6,
+   "texto": "Na tela da loja ou de cartão pro cliente"
+  },
+  {
+   "inicio": 24.4,
+   "texto": "Comenta ARVORE que eu te mando a fórmula no direct. Segue o @issoedica para mais dicas de IA"
+  }
+ ],
+ "mensagem_dm": "Aqui está a fórmula da árvore de Natal que pisca 🎄\n\n1. Abre uma planilha nova (sheets.new) e deixa as colunas A até X com 26 pixels\n2. Cola na célula A1:\n=MAKEARRAY(14;23;LAMBDA(y;x;SE(y=1;SE(x=12;\"⭐\";\"\");SE(y<=12;SE(ABS(x-12)<y;ESCOLHER(ALEATÓRIOENTRE(1;7);\"🔴\";\"🟡\";\"🔵\";\"🟢\";\"🟢\";\"🟢\";\"🟢\");\"\");SE(ABS(x-12)<=1;\"🟫\";\"\")))))\n3. Arquivo > Configurações > Cálculo > Recálculo: \"Ao alterar e a cada minuto\"\n\nPronto: as luzes trocam sozinhas. Dica: deixa o zoom em 125% e põe na tela da loja.\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_instagram": "Sua planilha também pode entrar no clima de Natal 🎄\nUma fórmula desenha a árvore e sorteia a cor de cada luz, sem instalar nada.\nFica linda na tela do caixa, na vitrine ou como cartão pro cliente.\n💬 Comenta ARVORE que eu te mando a fórmula pronta no direct\n\n#issoedica #googleplanilhas #natal #planilha #produtividade",
+ "titulo_youtube": "Árvore de Natal que pisca no Google Planilhas com 1 fórmula #shorts",
+ "descricao_youtube": "Como fazer uma árvore de Natal que pisca sozinha no Google Planilhas, com uma fórmula só.\n\nPasso a passo:\n1. Deixe as colunas A até X com 26 pixels\n2. Cole a fórmula na célula A1\n3. Arquivo > Configurações > Cálculo > Recálculo: Ao alterar e a cada minuto\n\nFórmula:\n=MAKEARRAY(14;23;LAMBDA(y;x;SE(y=1;SE(x=12;\"⭐\";\"\");SE(y<=12;SE(ABS(x-12)<y;ESCOLHER(ALEATÓRIOENTRE(1;7);\"🔴\";\"🟡\";\"🔵\";\"🟢\";\"🟢\";\"🟢\";\"🟢\");\"\");SE(ABS(x-12)<=1;\"🟫\";\"\")))))\n\n🔗 Google Planilhas: https://sheets.new",
+ "legenda_facebook": "Árvore de Natal no Google Planilhas com 1 fórmula 👇\n\nCole na célula A1 (colunas A até X com 26 pixels):\n=MAKEARRAY(14;23;LAMBDA(y;x;SE(y=1;SE(x=12;\"⭐\";\"\");SE(y<=12;SE(ABS(x-12)<y;ESCOLHER(ALEATÓRIOENTRE(1;7);\"🔴\";\"🟡\";\"🔵\";\"🟢\";\"🟢\";\"🟢\";\"🟢\");\"\");SE(ABS(x-12)<=1;\"🟫\";\"\")))))\n\nDepois: Arquivo > Configurações > Cálculo > Ao alterar e a cada minuto. As luzes trocam sozinhas.\n\nSiga o Isso É Dica para mais dicas. Compartilhe com quem ama planilha. Comente \"IA\" e receba mais dicas.\nGrupo VIP gratuito: https://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_tiktok": "Árvore de Natal que pisca numa planilha, com 1 fórmula 🎄 Fórmula no Instagram @issoedica #natal #planilha #googlesheets",
+ "texto_grupo_vip": "🎄 *Árvore de Natal que pisca no Google Planilhas*\n\n*1.* Abra sheets.new e deixe as colunas A até X com 26 pixels\n*2.* Cole na célula A1:\n=MAKEARRAY(14;23;LAMBDA(y;x;SE(y=1;SE(x=12;\"⭐\";\"\");SE(y<=12;SE(ABS(x-12)<y;ESCOLHER(ALEATÓRIOENTRE(1;7);\"🔴\";\"🟡\";\"🔵\";\"🟢\";\"🟢\";\"🟢\";\"🟢\");\"\");SE(ABS(x-12)<=1;\"🟫\";\"\")))))\n*3.* Arquivo > Configurações > Cálculo > *Ao alterar e a cada minuto*\n\nPronto: as luzes trocam de cor sozinhas. Fica ótima na tela da loja ou como cartão pro cliente.\n\n🔗 https://sheets.new"
+}
