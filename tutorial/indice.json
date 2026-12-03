@@ -1,5 +1,14 @@
 [
  {
+  "data": "2026-12-03",
+  "ferramenta": "Claude",
+  "palavra_chave": "PLANTA",
+  "link": "https://claude.ai",
+  "botao": "Abrir o Claude",
+  "mensagem_dm": "Aqui está o prompt da planta baixa humanizada 🏡\n\n1. Abre o Claude (claude.ai, grátis)\n2. Cola o prompt trocando pelos dados do SEU imóvel:\n\nSou corretor de imóveis. Desenha a planta baixa humanizada de uma casa térrea com 3 quartos (1 suíte), sala e cozinha integradas, varanda gourmet e garagem para 2 carros, num terreno de 10 x 25 m. Mostra a medida de cada cômodo, a área total e uma legenda com cores. Entrega como artefato visual, bonito para mandar ao cliente.\n\n3. Quando a planta aparecer, clica em Compartilhar e manda o link pro cliente\n\nObs.: é estudo ilustrativo para apresentar o imóvel, não substitui o projeto do arquiteto.\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+  "oferta": "Raio-X"
+ },
+ {
   "data": "2026-12-02",
   "ferramenta": "Google Planilhas",
   "palavra_chave": "ARVORE",

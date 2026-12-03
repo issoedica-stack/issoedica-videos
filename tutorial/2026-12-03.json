@@ -1,0 +1,86 @@
+{
+ "data": "2026-12-03",
+ "video": "2026-12-03.mp4",
+ "capa": "2026-12-03.capa.jpg",
+ "miniatura_youtube": "2026-12-03.yt.jpg",
+ "miniatura_texto": {
+  "contexto": "Planta colorida",
+  "promessa": "SÓ COM IA",
+  "cor": "amarelo"
+ },
+ "tema": "brasa",
+ "musica_estilo": "tropical house de verão com violão dedilhado e marimba, 116 bpm",
+ "ferramenta": "Claude",
+ "palavra_chave": "PLANTA",
+ "link": "https://claude.ai",
+ "botao": "Abrir o Claude",
+ "oferta": "Raio-X",
+ "gancho": "Imagina mandar a planta colorida da casa pro cliente antes da visita.",
+ "gancho_formato": 9,
+ "narracao_embutida": true,
+ "voz": {
+  "provedor": "nenhum (ElevenLabs bloqueado por pagamento: failed or incomplete payment)",
+  "voice_id": "uWkCxjyU0RSbwgIGZ1dy",
+  "modelo": "eleven_v4"
+ },
+ "cenas_ia": {
+  "imagem": "Gemini Criar imagem 9:16: escritório de imobiliária com tablet mostrando planta humanizada, chaves e maquete (cold open e cena final); 2 fundos de miniatura (planta holográfica sobre tablet, escolhida; maquete translúcida)",
+  "video": "sem cota: Gemini Criar vídeo falhou 2 vezes (pico de demanda); cold open feito com a imagem em zoom",
+  "musica": "Gemini Criar música: First Morning Here (tropical house, instrumental)"
+ },
+ "pauta_origem": {
+  "autor": "@mavgpt",
+  "link": "https://www.instagram.com/reel/DgS13ojBaRJ/",
+  "views": null,
+  "obs": "pauta INT Claude para projeto de casa/imóvel (57,3 mil curtidas, 30,9 mil comentários); refeita para corretor brasileiro com planta humanizada e quadro de áreas"
+ },
+ "narracao": [
+  {
+   "inicio": 0.0,
+   "texto": "Imagina mandar isso antes da visita (texto na tela, sem narração: ElevenLabs bloqueado por pagamento)"
+  },
+  {
+   "inicio": 3.4,
+   "texto": "Saiu de 1 frase no Claude, com medidas"
+  },
+  {
+   "inicio": 6.8,
+   "texto": "1. Abre o Claude (grátis no navegador)"
+  },
+  {
+   "inicio": 9.6,
+   "texto": "2. Descreve o imóvel (te mando o prompt)"
+  },
+  {
+   "inicio": 14.2,
+   "texto": "Ele desenha sozinho como artefato visual"
+  },
+  {
+   "inicio": 16.6,
+   "texto": "Pronta em minutos com legenda e área total"
+  },
+  {
+   "inicio": 19.6,
+   "texto": "Quadro de áreas medida de cada cômodo"
+  },
+  {
+   "inicio": 22.2,
+   "texto": "3. Compartilhar manda o link pro cliente"
+  },
+  {
+   "inicio": 25.2,
+   "texto": "Cliente encantado antes da visita"
+  },
+  {
+   "inicio": 28.0,
+   "texto": "Comenta PLANTA que eu te mando o prompt no direct. Segue o @issoedica para mais dicas de IA"
+  }
+ ],
+ "mensagem_dm": "Aqui está o prompt da planta baixa humanizada 🏡\n\n1. Abre o Claude (claude.ai, grátis)\n2. Cola o prompt trocando pelos dados do SEU imóvel:\n\nSou corretor de imóveis. Desenha a planta baixa humanizada de uma casa térrea com 3 quartos (1 suíte), sala e cozinha integradas, varanda gourmet e garagem para 2 carros, num terreno de 10 x 25 m. Mostra a medida de cada cômodo, a área total e uma legenda com cores. Entrega como artefato visual, bonito para mandar ao cliente.\n\n3. Quando a planta aparecer, clica em Compartilhar e manda o link pro cliente\n\nObs.: é estudo ilustrativo para apresentar o imóvel, não substitui o projeto do arquiteto.\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_instagram": "Corretor que manda planta bonita vende a visita antes de chegar no imóvel 🏡\nUma frase no Claude e sai a planta humanizada com a medida de cada cômodo, área total e legenda de cores.\nDepois é só mandar o link no WhatsApp do cliente.\n💬 Comenta PLANTA que eu te mando o prompt pronto no direct\n\n#issoedica #corretordeimoveis #plantabaixa #claudeai #inteligenciaartificial",
+ "titulo_youtube": "Planta baixa humanizada do imóvel em 1 frase no Claude #shorts",
+ "descricao_youtube": "Como corretor de imóveis pode criar uma planta baixa humanizada, com medidas, área total e legenda de cores, usando o Claude de graça.\n\nPasso a passo:\n1. Abra o Claude (claude.ai)\n2. Descreva o imóvel com o prompt abaixo\n3. Clique em Compartilhar e mande o link para o cliente\n\nPrompt:\nSou corretor de imóveis. Desenha a planta baixa humanizada de uma casa térrea com 3 quartos (1 suíte), sala e cozinha integradas, varanda gourmet e garagem para 2 carros, num terreno de 10 x 25 m. Mostra a medida de cada cômodo, a área total e uma legenda com cores. Entrega como artefato visual, bonito para mandar ao cliente.\n\nÉ um estudo ilustrativo para apresentar o imóvel, não substitui o projeto do arquiteto.\n\n🔗 Claude: https://claude.ai",
+ "legenda_facebook": "Planta baixa humanizada com IA para corretor de imóveis 👇\n\nCole no Claude (claude.ai), trocando pelos dados do seu imóvel:\nSou corretor de imóveis. Desenha a planta baixa humanizada de uma casa térrea com 3 quartos (1 suíte), sala e cozinha integradas, varanda gourmet e garagem para 2 carros, num terreno de 10 x 25 m. Mostra a medida de cada cômodo, a área total e uma legenda com cores. Entrega como artefato visual, bonito para mandar ao cliente.\n\nSiga o Isso É Dica para mais dicas de IA. Compartilhe com um corretor amigo. Comente \"IA\" que eu te mando mais prompts.\nGrupo VIP gratuito: https://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_tiktok": "Planta baixa colorida do imóvel em 1 frase no Claude 🏡 Prompt no Instagram @issoedica #corretordeimoveis #plantabaixa #ia",
+ "texto_grupo_vip": "🏡 *Planta baixa humanizada em 1 frase no Claude*\n\nIdeal pra corretor, imobiliária e quem vende ou aluga imóvel.\n\n*1.* Abra o Claude: claude.ai (grátis)\n*2.* Cole o prompt trocando pelos dados do seu imóvel:\n\nSou corretor de imóveis. Desenha a planta baixa humanizada de uma casa térrea com 3 quartos (1 suíte), sala e cozinha integradas, varanda gourmet e garagem para 2 carros, num terreno de 10 x 25 m. Mostra a medida de cada cômodo, a área total e uma legenda com cores. Entrega como artefato visual, bonito para mandar ao cliente.\n\n*3.* Quando a planta aparecer, clique em *Compartilhar* e mande o link pro cliente\n\nSai com medida de cada cômodo, área total e legenda de cores. É estudo ilustrativo, não substitui projeto de arquiteto."
+}

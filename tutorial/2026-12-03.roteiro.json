@@ -1,0 +1,209 @@
+{
+ "titulo": "Claude: planta baixa humanizada da casa em 1 frase",
+ "tema": "brasa",
+ "musica": "musica.mp3",
+ "musica_db": -5,
+ "hook": [
+  [
+   "Imagina",
+   "mandar",
+   "isso"
+  ],
+  [
+   "antes",
+   "da",
+   "visita"
+  ]
+ ],
+ "hook_hl": [
+  "visita"
+ ],
+ "cta": {
+  "pre": "Comenta",
+  "kw": "PLANTA",
+  "pos": "que eu te mando o prompt\nno direct\nSegue o @issoedica para\nmais dicas de IA"
+ },
+ "scenes": [
+  {
+   "type": "media",
+   "d": 3.4,
+   "img": "cena.jpg",
+   "z0": 1.0,
+   "z1": 1.12,
+   "focus": [
+    0.42,
+    0.55
+   ],
+   "stamp": "PLANTA PRONTA",
+   "flash": true
+  },
+  {
+   "d": 3.4,
+   "imgs": [
+    "s_planta1.jpg"
+   ],
+   "b0": [
+    560,
+    85,
+    930,
+    550
+   ],
+   "b1": [
+    600,
+    200,
+    900,
+    550
+   ],
+   "cap": "Saiu de 1 frase",
+   "sub": "no Claude, com medidas",
+   "flash": true,
+   "ding": 0.5
+  },
+  {
+   "d": 2.8,
+   "imgs": [
+    "s_home.jpg"
+   ],
+   "b0": [
+    300,
+    230,
+    980,
+    520
+   ],
+   "b1": [
+    310,
+    370,
+    970,
+    495
+   ],
+   "cap": "1. Abre o Claude",
+   "sub": "(grátis no navegador)",
+   "hl": [
+    313,
+    381,
+    968,
+    486
+   ]
+  },
+  {
+   "type": "prompt",
+   "d": 4.6,
+   "app": "claude.ai",
+   "text": "Sou corretor de imóveis. Desenha a planta baixa humanizada de uma casa térrea com 3 quartos (1 suíte), sala e cozinha integradas, varanda gourmet e garagem para 2 carros, num terreno de 10 x 25 m. Mostra a medida de cada cômodo, a área total e uma legenda com cores.",
+   "tap": true,
+   "cap": "2. Descreve o imóvel",
+   "sub": "(te mando o prompt)"
+  },
+  {
+   "d": 2.4,
+   "imgs": [
+    "s_envio.jpg"
+   ],
+   "b0": [
+    250,
+    60,
+    1030,
+    360
+   ],
+   "b1": [
+    260,
+    200,
+    960,
+    350
+   ],
+   "cap": "Ele desenha sozinho",
+   "sub": "como artefato visual"
+  },
+  {
+   "d": 3.0,
+   "imgs": [
+    "s_full.jpg"
+   ],
+   "b0": [
+    160,
+    110,
+    690,
+    515
+   ],
+   "b1": [
+    340,
+    140,
+    670,
+    420
+   ],
+   "cap": "Pronta em minutos",
+   "sub": "com legenda e área total",
+   "flash": true,
+   "ding": 0.4
+  },
+  {
+   "d": 2.6,
+   "imgs": [
+    "s_planta1.jpg"
+   ],
+   "b0": [
+    960,
+    140,
+    1280,
+    550
+   ],
+   "b1": [
+    965,
+    230,
+    1280,
+    540
+   ],
+   "cap": "Quadro de áreas",
+   "sub": "medida de cada cômodo"
+  },
+  {
+   "d": 3.0,
+   "imgs": [
+    "s_pronto.jpg"
+   ],
+   "b0": [
+    600,
+    40,
+    1280,
+    520
+   ],
+   "b1": [
+    990,
+    40,
+    1280,
+    340
+   ],
+   "cap": "3. Compartilhar",
+   "sub": "manda o link pro cliente",
+   "hl": [
+    1148,
+    48,
+    1270,
+    78
+   ],
+   "tap": [
+    1208,
+    63
+   ]
+  },
+  {
+   "type": "media",
+   "d": 2.8,
+   "img": "cena.jpg",
+   "z0": 1.18,
+   "z1": 1.0,
+   "focus": [
+    0.42,
+    0.6
+   ],
+   "cap": "Cliente encantado",
+   "sub": "antes da visita"
+  },
+  {
+   "type": "cta",
+   "d": 5.0,
+   "flash": true
+  }
+ ],
+ "loudnorm_final": -14
+}
