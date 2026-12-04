@@ -1,0 +1,78 @@
+{
+ "data": "2026-12-04",
+ "video": "2026-12-04.mp4",
+ "capa": "2026-12-04.capa.jpg",
+ "miniatura_youtube": "2026-12-04.yt.jpg",
+ "miniatura_texto": {
+  "contexto": "Wi-Fi da loja",
+  "promessa": "SEM TÉCNICO",
+  "cor": "verde"
+ },
+ "tema": "lima",
+ "musica_estilo": "afrohouse (trilha de reserva motor/trilhas/afrohouse-2026-11-11.mp3)",
+ "ferramenta": "Claude",
+ "palavra_chave": "WIFI",
+ "link": "https://claude.ai",
+ "botao": "Abrir o Claude",
+ "oferta": "Raio-X",
+ "gancho": "É assim que eu acho o culpado do Wi-Fi da loja, sem chamar técnico.",
+ "gancho_formato": 16,
+ "narracao_embutida": true,
+ "voz": {
+  "provedor": "nenhum (ElevenLabs bloqueado por pagamento: failed or incomplete payment)",
+  "voice_id": "uWkCxjyU0RSbwgIGZ1dy",
+  "modelo": "eleven_v4"
+ },
+ "cenas_ia": {
+  "imagem": "Gemini Criar imagem 9:16: cafeteria com maquininha aprovada e roteador (cold open e final), mesma cafeteria com maquininha em erro e roteador perto do micro-ondas (antes), fundo da miniatura (roteador holográfico)",
+  "video": "sem cota: assinatura Google AI Pro encerrada, Criar vídeo bloqueado",
+  "musica": "sem cota: Criar música indisponível sem o plano Pro; trilha de reserva afrohouse"
+ },
+ "pauta_origem": {
+  "autor": "@hackerr.ia",
+  "link": "https://www.instagram.com/reel/DgNZPMmh83f/",
+  "views": 1265693,
+  "obs": "PAUTA INT Claude conserta o Wi-Fi; refeita para loja brasileira com maquininha de cartão, sem acesso ao roteador (diagnóstico por descrição)"
+ },
+ "narracao": [
+  {
+   "inicio": 0.0,
+   "texto": "É assim que acho o culpado do Wi-Fi"
+  },
+  {
+   "inicio": 3.4,
+   "texto": "Antes: maquininha falhando à tarde"
+  },
+  {
+   "inicio": 6.8,
+   "texto": "1. Abre o Claude (grátis no navegador)"
+  },
+  {
+   "inicio": 10.0,
+   "texto": "2. Conta o sintoma"
+  },
+  {
+   "inicio": 14.8,
+   "texto": "Achou o culpado: o micro-ondas ao lado"
+  },
+  {
+   "inicio": 18.4,
+   "texto": "3. Faz o ajuste: canal 1 e 20 MHz"
+  },
+  {
+   "inicio": 22.0,
+   "texto": "Venda aprovada, sem chamar técnico"
+  },
+  {
+   "inicio": 24.8,
+   "texto": "Comenta WIFI que eu te mando o prompt no direct"
+  }
+ ],
+ "mensagem_dm": "Aqui está o prompt do diagnóstico do Wi-Fi 📶\n\n1. Abre o Claude (claude.ai, grátis)\n2. Cola o prompt trocando pelo SEU caso (horário que cai e o que fica perto do roteador):\n\nO Wi-Fi da minha loja cai toda tarde e a maquininha de cartão falha na hora de cobrar. O roteador fica atrás do balcão, perto do micro-ondas. Me dá o diagnóstico do mais provável ao menos provável e os ajustes que eu mesmo faço no roteador, em passos curtos.\n\n3. Comece pelos ajustes físicos e depois os do roteador (canal 1 ou 6 no 2,4 GHz e largura de 20 MHz)\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_instagram": "Maquininha que falha na hora de cobrar é cliente indo embora 📶\nConta o sintoma pro Claude e ele lista as causas do Wi-Fi caindo, da mais provável à menos provável.\nDepois passa os ajustes que você mesmo faz no roteador, em minutos.\n💬 Comenta WIFI que eu te mando o prompt pronto no direct\n\n#issoedica #wifi #maquininha #claudeai #pequenosnegocios",
+ "titulo_youtube": "Wi-Fi da loja caindo? O Claude acha o culpado em minutos #shorts",
+ "descricao_youtube": "Como descobrir por que o Wi-Fi da loja cai e a maquininha de cartão falha, usando o Claude de graça.\n\nPasso a passo:\n1. Abra o Claude (claude.ai)\n2. Conte o sintoma com o prompt abaixo (horário e o que fica perto do roteador)\n3. Faça os ajustes sugeridos: afastar o roteador do micro-ondas, canal 1 ou 6 no 2,4 GHz e largura de 20 MHz\n\nPrompt:\nO Wi-Fi da minha loja cai toda tarde e a maquininha de cartão falha na hora de cobrar. O roteador fica atrás do balcão, perto do micro-ondas. Me dá o diagnóstico do mais provável ao menos provável e os ajustes que eu mesmo faço no roteador, em passos curtos.\n\n🔗 Claude: https://claude.ai",
+ "legenda_facebook": "Wi-Fi da loja caindo e maquininha falhando? Diagnóstico com IA 👇\n\nCole no Claude (claude.ai), trocando pelo seu caso:\nO Wi-Fi da minha loja cai toda tarde e a maquininha de cartão falha na hora de cobrar. O roteador fica atrás do balcão, perto do micro-ondas. Me dá o diagnóstico do mais provável ao menos provável e os ajustes que eu mesmo faço no roteador, em passos curtos.\n\nSiga o Isso É Dica para mais dicas de IA. Compartilhe com quem tem loja. Comente \"IA\" que eu te mando mais prompts.\nGrupo VIP gratuito: https://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_tiktok": "Wi-Fi da loja caindo? O Claude acha o culpado 📶 Prompt no Instagram @issoedica #wifi #maquininha #ia",
+ "texto_grupo_vip": "📶 *Wi-Fi da loja caindo? O Claude acha o culpado*\n\nPra quem perde venda com a maquininha falhando na hora de cobrar.\n\n*1.* Abra o Claude: claude.ai (grátis)\n*2.* Cole o prompt trocando pelo seu caso:\n\nO Wi-Fi da minha loja cai toda tarde e a maquininha de cartão falha na hora de cobrar. O roteador fica atrás do balcão, perto do micro-ondas. Me dá o diagnóstico do mais provável ao menos provável e os ajustes que eu mesmo faço no roteador, em passos curtos.\n\n*3.* Faça os ajustes: afaste o roteador do micro-ondas, deixe no alto e ventilado, e no painel do roteador use canal 1 (ou 6) no 2,4 GHz com largura de 20 MHz\n\nDica extra: se a maquininha tem chip 4G, deixe ativo como reserva."
+}

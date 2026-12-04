@@ -1,0 +1,172 @@
+{
+ "titulo": "Claude: descubra por que o Wi-Fi da loja cai e a maquininha falha",
+ "tema": "lima",
+ "musica": "musica.mp3",
+ "musica_db": -5,
+ "hook": [
+  [
+   "É",
+   "assim",
+   "que",
+   "acho"
+  ],
+  [
+   "o",
+   "culpado",
+   "do",
+   "Wi-Fi"
+  ]
+ ],
+ "hook_hl": [
+  "culpado"
+ ],
+ "cta": {
+  "pre": "Comenta",
+  "kw": "WIFI",
+  "pos": "que eu te mando o prompt\nno direct\nSegue o @issoedica para\nmais dicas de IA"
+ },
+ "scenes": [
+  {
+   "type": "media",
+   "d": 3.4,
+   "img": "depois.jpg",
+   "z0": 1.0,
+   "z1": 1.12,
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "stamp": "VENDA APROVADA",
+   "flash": true
+  },
+  {
+   "type": "media",
+   "d": 3.4,
+   "img": "antes.jpg",
+   "z0": 1.0,
+   "z1": 1.12,
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "cap": "Antes:",
+   "sub": "maquininha falhando à tarde"
+  },
+  {
+   "d": 3.2,
+   "imgs": [
+    "s_prompt.jpg"
+   ],
+   "b0": [
+    300,
+    300,
+    980,
+    430
+   ],
+   "b1": [
+    312,
+    305,
+    968,
+    420
+   ],
+   "cap": "1. Abre o Claude",
+   "sub": "(grátis no navegador)",
+   "hl": [
+    318,
+    312,
+    962,
+    380
+   ],
+   "blur": [
+    [
+     480,
+     235,
+     780,
+     300
+    ]
+   ]
+  },
+  {
+   "type": "prompt",
+   "d": 4.8,
+   "app": "claude.ai",
+   "text": "O Wi-Fi da minha loja cai toda tarde e a maquininha de cartão falha na hora de cobrar. O roteador fica atrás do balcão, perto do micro-ondas. Me dá o diagnóstico do mais provável ao menos provável.",
+   "tap": true,
+   "cap": "2. Conta o sintoma",
+   "sub": "(te mando o prompt)"
+  },
+  {
+   "d": 3.6,
+   "imgs": [
+    "s_diag.jpg"
+   ],
+   "b0": [
+    260,
+    260,
+    1015,
+    520
+   ],
+   "b1": [
+    270,
+    330,
+    760,
+    470
+   ],
+   "cap": "Achou o culpado",
+   "sub": "o micro-ondas ao lado",
+   "hl": [
+    276,
+    368,
+    470,
+    412
+   ],
+   "flash": true,
+   "ding": 0.5
+  },
+  {
+   "d": 3.6,
+   "imgs": [
+    "s_ajuste.jpg"
+   ],
+   "b0": [
+    260,
+    150,
+    970,
+    420
+   ],
+   "b1": [
+    270,
+    160,
+    960,
+    290
+   ],
+   "cap": "3. Faz o ajuste",
+   "sub": "canal 1 e 20 MHz",
+   "hl": [
+    300,
+    218,
+    955,
+    262
+   ]
+  },
+  {
+   "type": "media",
+   "d": 2.8,
+   "img": "depois.jpg",
+   "z0": 1.18,
+   "z1": 1.0,
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "cap": "Venda aprovada",
+   "sub": "sem chamar técnico"
+  },
+  {
+   "type": "cta",
+   "d": 5.0,
+   "flash": true
+  }
+ ],
+ "loudnorm_final": -14
+}
