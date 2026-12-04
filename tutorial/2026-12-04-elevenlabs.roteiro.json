@@ -1,0 +1,12 @@
+{"titulo": "ElevenLabs: efeitos sonoros para Reels a partir de uma descrição", "tema": "lima", "musica": "/tmp/repo/motor/trilhas/tech-house-leve-2026-11-12.mp3", "musica_db": -26,
+"hook": [["Som", "de", "cafeteria"], ["sem", "gravar", "nada"]], "hook_hl": ["sem", "gravar"],
+"cta": {"pre": "Comenta", "kw": "VOZ", "pos": "que eu te mando o link\ndo ElevenLabs\nSegue o @issoedica"},
+"scenes": [
+{"type": "kinetic", "d": 3.0, "lines": [["É assim que eu ponho", 0.1, [245, 246, 250], 84], ["som de cafeteria", 0.7, [255, 212, 0], 92], ["no Reel", 1.3, [245, 246, 250], 90], ["sem gravar nada", 1.9, [245, 246, 250], 84]]},
+{"d": 2.4, "imgs": ["screenshot-1796411266950-5.jpg"], "blur": [[0, 0, 1280, 40], [1230, 45, 1275, 85]], "b0": [256, 90, 1245, 380], "b1": [276, 110, 920, 300], "stamp": "O RESULTADO:", "flash": true},
+{"d": 2.8, "imgs": ["screenshot-1796411201820-0.jpg"], "blur": [[0, 0, 1280, 40], [1230, 45, 1275, 85], [890, 520, 1040, 560]], "b0": [0, 40, 1280, 609], "b1": [0, 280, 640, 609], "cap": "1. Abre o Sound Effects", "sub": "no ElevenLabs", "hl": [12, 380, 243, 410]},
+{"d": 2.6, "imgs": ["screenshot-1796411201820-0.jpg"], "blur": [[0, 0, 1280, 40], [890, 520, 1040, 560]], "b0": [256, 90, 1245, 609], "b1": [430, 400, 1108, 570], "cap": "2. Descreve o som", "sub": "em inglês, com detalhes", "hl": [440, 455, 1045, 505]},
+{"d": 2.6, "imgs": ["screenshot-1796411254982-3.jpg"], "blur": [[0, 0, 1280, 40], [1230, 45, 1275, 85]], "b0": [256, 90, 1245, 375], "b1": [276, 110, 920, 300], "cap": "3. Ou busca um pronto", "sub": "ex.: coffee shop", "hl": [280, 118, 1240, 175], "tap": [301, 146], "ding": 0.9},
+{"type": "compare", "d": 2.6, "a_label": "Gravando o som:", "a": "1 tarde", "b_label": "No ElevenLabs:", "b": "segundos"},
+{"type": "cta", "d": 3.6, "flash": true}
+]}
