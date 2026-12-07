@@ -1,5 +1,14 @@
 [
  {
+  "data": "2026-12-07",
+  "ferramenta": "ChatGPT",
+  "palavra_chave": "ESTOQUE",
+  "link": "https://chatgpt.com",
+  "botao": "Abrir o ChatGPT",
+  "mensagem_dm": "Aqui está o prompt para conferir o estoque no ChatGPT 👇\n\n1) Abra o ChatGPT (grátis): https://chatgpt.com\n2) Cole:\n\"Confere meu estoque: compara as duas listas e me mostra só os itens que não batem, numa tabela com produto, sistema, contagem, diferença e prejuízo (preço de custo). SISTEMA: [cole aqui: produto, quantidade e preço de custo]. CONTAGEM: [cole aqui: produto e quantidade contada]. No fim, o prejuízo total.\"\n3) Depois peça: \"Agora monta a mensagem de pedido de reposição desses itens para eu mandar no WhatsApp do fornecedor.\"\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+  "oferta": "Raio-X"
+ },
+ {
   "data": "2026-12-04",
   "ferramenta": "Claude",
   "palavra_chave": "WIFI",

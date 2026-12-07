@@ -1,0 +1,78 @@
+{
+ "data": "2026-12-07",
+ "video": "2026-12-07.mp4",
+ "capa": "2026-12-07.capa.jpg",
+ "miniatura_youtube": "2026-12-07.yt.jpg",
+ "miniatura_texto": {
+  "contexto": "Prejuízo no estoque",
+  "promessa": "ACHADO",
+  "cor": "amarelo"
+ },
+ "tema": "magenta",
+ "musica_estilo": "synthwave pop (trilha de reserva motor/trilhas/synthwave-pop-2026-11-24.mp3)",
+ "ferramenta": "ChatGPT",
+ "palavra_chave": "ESTOQUE",
+ "link": "https://chatgpt.com",
+ "botao": "Abrir o ChatGPT",
+ "oferta": "Raio-X",
+ "gancho": "Ainda confere o estoque item por item, na mão?",
+ "gancho_formato": 14,
+ "narracao_embutida": true,
+ "voz": {
+  "provedor": "nenhum (ElevenLabs bloqueado por pagamento: failed or incomplete payment)",
+  "voice_id": "uWkCxjyU0RSbwgIGZ1dy",
+  "modelo": "eleven_v4"
+ },
+ "cenas_ia": {
+  "imagem": "sem cena: aba do Gemini travou (renderer frozen) em 2 abas; cold open com o resultado real da tela",
+  "video": "sem cota: assinatura Google AI Pro encerrada",
+  "musica": "sem cota: trilha de reserva synthwave pop"
+ },
+ "pauta_origem": {
+  "autor": "@elgabry.excel",
+  "link": "https://www.instagram.com/reel/DgTLFgiM0t4/",
+  "views": 213664,
+  "obs": "PAUTA INT Excel Ctrl+\\ (diferenças entre colunas); Excel web pede login, refeita com IA: ChatGPT confere sistema x contagem, calcula o prejuízo e monta o pedido de reposição"
+ },
+ "narracao": [
+  {
+   "inicio": 0.0,
+   "texto": "Ainda confere o estoque na mão?"
+  },
+  {
+   "inicio": 0.0,
+   "texto": "R$ 111 de furo achados"
+  },
+  {
+   "inicio": 3.4,
+   "texto": "1. Abre o ChatGPT (grátis no navegador)"
+  },
+  {
+   "inicio": 6.4,
+   "texto": "2. Cola as 2 listas: sistema e contagem"
+  },
+  {
+   "inicio": 11.6,
+   "texto": "Achou o furo: feijão, café e leite"
+  },
+  {
+   "inicio": 15.4,
+   "texto": "3. Pede a reposição pro fornecedor"
+  },
+  {
+   "inicio": 18.8,
+   "texto": "Pedido pronto, é só mandar no WhatsApp"
+  },
+  {
+   "inicio": 22.2,
+   "texto": "Comenta ESTOQUE que eu te mando o prompt no direct"
+  }
+ ],
+ "mensagem_dm": "Aqui está o prompt para conferir o estoque no ChatGPT 👇\n\n1) Abra o ChatGPT (grátis): https://chatgpt.com\n2) Cole:\n\"Confere meu estoque: compara as duas listas e me mostra só os itens que não batem, numa tabela com produto, sistema, contagem, diferença e prejuízo (preço de custo). SISTEMA: [cole aqui: produto, quantidade e preço de custo]. CONTAGEM: [cole aqui: produto e quantidade contada]. No fim, o prejuízo total.\"\n3) Depois peça: \"Agora monta a mensagem de pedido de reposição desses itens para eu mandar no WhatsApp do fornecedor.\"\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_instagram": "Seu estoque tem furo e você nem sabe onde está.\n\nCola a lista do sistema e a da contagem no ChatGPT e ele mostra só o que não bate, com o prejuízo calculado.\nDe quebra, já monta o pedido de reposição pro fornecedor.\n\n💬 Comenta ESTOQUE que eu te mando o prompt pronto no direct\n\n#issoedica #chatgpt #estoque #gestaodeloja #iaparanegocios",
+ "titulo_youtube": "ChatGPT confere seu estoque e acha o prejuízo em segundos #shorts",
+ "descricao_youtube": "Como usar o ChatGPT para conferir o estoque da loja: ele compara a lista do sistema com a contagem, mostra só os itens que não batem e calcula o prejuízo.\n\nPasso a passo:\n1. Abra o ChatGPT (grátis no navegador)\n2. Cole as duas listas com o prompt abaixo\n3. Peça a mensagem de reposição para o fornecedor\n\nPrompt:\nConfere meu estoque: compara as duas listas e me mostra só os itens que não batem, numa tabela com produto, sistema, contagem, diferença e prejuízo (preço de custo). SISTEMA: [cole aqui: produto, quantidade e preço de custo]. CONTAGEM: [cole aqui: produto e quantidade contada]. No fim, o prejuízo total.\n\n🔗 ChatGPT: https://chatgpt.com",
+ "legenda_facebook": "Conferência de estoque com ChatGPT 👇\n\nPrompt: Confere meu estoque: compara as duas listas e me mostra só os itens que não batem, numa tabela com produto, sistema, contagem, diferença e prejuízo (preço de custo). SISTEMA: [cole aqui: produto, quantidade e preço de custo]. CONTAGEM: [cole aqui: produto e quantidade contada]. No fim, o prejuízo total.\n\nDepois peça: \"Agora monta a mensagem de pedido de reposição desses itens para eu mandar no WhatsApp do fornecedor.\"\n\nSiga a página para mais dicas de IA. Compartilhe com quem tem loja. Comente \"IA\" que eu te ajudo. Grupo VIP gratuito: https://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_tiktok": "ChatGPT confere o estoque e acha o prejuízo em segundos. Prompt completo no Instagram @issoedica #chatgpt #estoque #ia",
+ "texto_grupo_vip": "*Ache o furo do estoque com o ChatGPT* 📦\n\n*1.* Abra o ChatGPT (grátis): https://chatgpt.com\n*2.* Cole a lista do sistema e a da contagem com este prompt:\n\n\"Confere meu estoque: compara as duas listas e me mostra só os itens que não batem, numa tabela com produto, sistema, contagem, diferença e prejuízo (preço de custo). SISTEMA: [cole aqui: produto, quantidade e preço de custo]. CONTAGEM: [cole aqui: produto e quantidade contada]. No fim, o prejuízo total.\"\n\n*3.* Depois peça: \"Agora monta a mensagem de pedido de reposição desses itens para eu mandar no WhatsApp do fornecedor.\"\n\nNo teste aqui ele achou R$ 111 de diferença em 3 produtos, em segundos."
+}

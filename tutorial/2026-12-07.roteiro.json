@@ -1,0 +1,215 @@
+{
+ "titulo": "ChatGPT: confere o estoque e acha o prejuízo em segundos",
+ "tema": "magenta",
+ "musica": "musica.mp3",
+ "musica_db": -5,
+ "hook": [
+  [
+   "Ainda",
+   "confere",
+   "o",
+   "estoque"
+  ],
+  [
+   "na",
+   "mão?"
+  ]
+ ],
+ "hook_hl": [
+  "mão?"
+ ],
+ "cta": {
+  "pre": "Comenta",
+  "kw": "ESTOQUE",
+  "pos": "que eu te mando o prompt\nno direct\nSegue o @issoedica para\nmais dicas de IA"
+ },
+ "scenes": [
+  {
+   "d": 3.4,
+   "imgs": [
+    "s_total.jpg"
+   ],
+   "b0": [
+    283,
+    170,
+    760,
+    310
+   ],
+   "b1": [
+    290,
+    195,
+    640,
+    290
+   ],
+   "stamp": "R$ 111 ACHADOS",
+   "flash": true,
+   "blur": [
+    [
+     280,
+     470,
+     1060,
+     609
+    ],
+    [
+     0,
+     540,
+     60,
+     609
+    ]
+   ]
+  },
+  {
+   "d": 3.0,
+   "imgs": [
+    "s_inicio.jpg"
+   ],
+   "b0": [
+    260,
+    150,
+    1060,
+    420
+   ],
+   "b1": [
+    280,
+    270,
+    1050,
+    340
+   ],
+   "cap": "1. Abre o ChatGPT",
+   "sub": "(grátis no navegador)",
+   "hl": [
+    284,
+    280,
+    1048,
+    330
+   ],
+   "tap": [
+    640,
+    305
+   ],
+   "blur": [
+    [
+     0,
+     540,
+     60,
+     609
+    ]
+   ]
+  },
+  {
+   "type": "prompt",
+   "d": 5.2,
+   "app": "chatgpt.com",
+   "text": "Confere meu estoque: compara a lista do SISTEMA com a da CONTAGEM e me mostra só os itens que não batem, com diferença e prejuízo pelo preço de custo.",
+   "tap": true,
+   "cap": "2. Cola as 2 listas",
+   "sub": "(te mando o prompt)"
+  },
+  {
+   "d": 3.8,
+   "imgs": [
+    "s_tabela.jpg"
+   ],
+   "b0": [
+    275,
+    110,
+    1058,
+    270
+   ],
+   "b1": [
+    278,
+    150,
+    1056,
+    268
+   ],
+   "cap": "Achou o furo",
+   "sub": "feijão, café e leite",
+   "hl": [
+    278,
+    156,
+    1054,
+    264
+   ],
+   "flash": true,
+   "ding": 0.5
+  },
+  {
+   "d": 3.4,
+   "imgs": [
+    "s_pedido.jpg"
+   ],
+   "b0": [
+    270,
+    300,
+    1060,
+    590
+   ],
+   "b1": [
+    285,
+    460,
+    1055,
+    540
+   ],
+   "cap": "3. Pede a reposição",
+   "sub": "pro fornecedor",
+   "hl": [
+    288,
+    468,
+    1050,
+    528
+   ],
+   "tap": [
+    1023,
+    559
+   ],
+   "blur": [
+    [
+     0,
+     540,
+     60,
+     609
+    ]
+   ]
+  },
+  {
+   "d": 3.4,
+   "imgs": [
+    "s_msg.jpg"
+   ],
+   "b0": [
+    283,
+    60,
+    1050,
+    400
+   ],
+   "b1": [
+    290,
+    130,
+    800,
+    300
+   ],
+   "cap": "Pedido pronto",
+   "sub": "é só mandar no WhatsApp",
+   "blur": [
+    [
+     280,
+     465,
+     1060,
+     609
+    ],
+    [
+     0,
+     540,
+     60,
+     609
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "d": 5.0,
+   "flash": true
+  }
+ ],
+ "loudnorm_final": -14
+}
