@@ -1,0 +1,13 @@
+{"titulo": "Higgsfield: nota de 0 a 100 para o seu Reel antes de postar", "tema": "magenta", "musica": "/tmp/repo/motor/trilhas/synthwave-pop-2026-11-24.mp3", "musica_db": -26,
+"hook": [["Testa", "o", "gancho"], ["antes", "de", "postar"]], "hook_hl": ["antes"],
+"cta": {"pre": "Comenta", "kw": "VIDEO", "pos": "que eu te mando o link\npra testar o preditor\nSegue o @issoedica"},
+"scenes": [
+{"type": "kinetic", "d": 3.0, "lines": [["Você posta o Reel", 0.1, [245, 246, 250], 86], ["sem testar o gancho", 0.7, [245, 246, 250], 84], ["antes? Erro.", 1.4, [255, 70, 190], 94]]},
+{"d": 2.4, "imgs": ["score90.jpg"], "b0": [880, 200, 1210, 609], "b1": [900, 215, 1190, 480], "stamp": "O RESULTADO:", "flash": true},
+{"d": 2.8, "imgs": ["topo.jpg"], "b0": [0, 50, 1280, 609], "b1": [16, 110, 620, 560], "cap": "1. Abre o Preditor", "sub": "no Higgsfield", "hl": [40, 130, 500, 215]},
+{"d": 2.6, "imgs": ["metricas.jpg"], "b0": [16, 50, 620, 609], "b1": [40, 90, 590, 480], "cap": "2. Envia o seu vídeo", "sub": "até 15 segundos", "hl": [49, 97, 571, 469], "tap": [309, 255]},
+{"d": 2.4, "imgs": ["metricas.jpg"], "b0": [16, 300, 620, 600], "b1": [40, 460, 590, 590], "cap": "3. Clica em Prever", "hl": [49, 493, 571, 538], "tap": [310, 516]},
+{"d": 2.6, "imgs": ["topo.jpg"], "b0": [624, 120, 1250, 600], "b1": [640, 380, 1240, 590], "cap": "Vê a nota do gancho", "sub": "e a taxa de retenção", "hl": [860, 520, 1012, 572], "ding": 0.9},
+{"type": "compare", "d": 2.6, "a_label": "Postando no escuro:", "a": "só torcendo", "b_label": "Com o Preditor:", "b": "nota antes"},
+{"type": "cta", "d": 3.6, "flash": true}
+]}
