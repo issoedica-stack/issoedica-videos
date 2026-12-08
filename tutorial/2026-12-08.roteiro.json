@@ -1,0 +1,250 @@
+{
+ "titulo": "Gemini: cardápio de Natal com botão de encomenda no WhatsApp",
+ "tema": "editorial",
+ "musica": "musica.mp3",
+ "musica_db": -5,
+ "loudnorm_final": -14,
+ "hook": [
+  [
+   "Para",
+   "de",
+   "mandar"
+  ],
+  [
+   "print",
+   "de",
+   "cardápio"
+  ]
+ ],
+ "hook_hl": [
+  "cardápio"
+ ],
+ "cta": {
+  "pre": "Comenta",
+  "kw": "CARDAPIO",
+  "pos": "que eu te mando o prompt\nno direct\nSegue o @issoedica para\nmais dicas de IA"
+ },
+ "scenes": [
+  {
+   "d": 3.4,
+   "imgs": [
+    "s_hero.jpg"
+   ],
+   "b0": [
+    300,
+    60,
+    1020,
+    460
+   ],
+   "b1": [
+    400,
+    120,
+    920,
+    420
+   ],
+   "stamp": "O RESULTADO",
+   "flash": true,
+   "blur": [
+    [
+     0,
+     610,
+     50,
+     665
+    ]
+   ]
+  },
+  {
+   "d": 3.0,
+   "imgs": [
+    "s_precos.jpg"
+   ],
+   "b0": [
+    400,
+    50,
+    910,
+    580
+   ],
+   "b1": [
+    415,
+    200,
+    900,
+    300
+   ],
+   "cap": "Preço e botão",
+   "sub": "em cada item",
+   "hl": [
+    626,
+    224,
+    880,
+    272
+   ],
+   "blur": [
+    [
+     0,
+     610,
+     50,
+     665
+    ]
+   ]
+  },
+  {
+   "d": 2.8,
+   "imgs": [
+    "s_inicio.jpg"
+   ],
+   "b0": [
+    300,
+    180,
+    1030,
+    440
+   ],
+   "b1": [
+    330,
+    290,
+    1000,
+    375
+   ],
+   "cap": "1. Abre o Gemini",
+   "sub": "(grátis no navegador)",
+   "hl": [
+    338,
+    302,
+    994,
+    362
+   ],
+   "tap": [
+    612,
+    332
+   ],
+   "blur": [
+    [
+     0,
+     610,
+     50,
+     665
+    ]
+   ]
+  },
+  {
+   "type": "prompt",
+   "d": 5.4,
+   "app": "gemini.google.com",
+   "text": "Cria uma página de cardápio de Natal da minha doceria, pronta pra mandar no WhatsApp: panetone recheado R$ 59,90, chocotone trufado R$ 49,90... Vermelho e dourado, neve caindo e um botão Encomendar pelo WhatsApp em cada item.",
+   "tap": true,
+   "cap": "2. Lista produtos e preços",
+   "sub": "(te mando o prompt)"
+  },
+  {
+   "d": 3.0,
+   "imgs": [
+    "s_hero.jpg"
+   ],
+   "b0": [
+    52,
+    60,
+    1265,
+    665
+   ],
+   "b1": [
+    400,
+    120,
+    920,
+    460
+   ],
+   "cap": "Pronto em segundos",
+   "sub": "com neve caindo",
+   "flash": true,
+   "ding": 0.5,
+   "blur": [
+    [
+     0,
+     610,
+     50,
+     665
+    ]
+   ]
+  },
+  {
+   "d": 3.2,
+   "imgs": [
+    "s_whats.jpg"
+   ],
+   "b0": [
+    380,
+    160,
+    900,
+    560
+   ],
+   "b1": [
+    430,
+    200,
+    890,
+    360
+   ],
+   "cap": "3. Põe o WhatsApp da loja",
+   "sub": "o pedido chega escrito",
+   "hl": [
+    460,
+    312,
+    857,
+    352
+   ],
+   "blur": [
+    [
+     0,
+     610,
+     50,
+     665
+    ]
+   ]
+  },
+  {
+   "d": 2.8,
+   "imgs": [
+    "s_share.jpg"
+   ],
+   "b0": [
+    700,
+    0,
+    1280,
+    300
+   ],
+   "b1": [
+    960,
+    10,
+    1230,
+    150
+   ],
+   "cap": "Compartilha o link",
+   "sub": "e manda pros clientes",
+   "hl": [
+    1030,
+    60,
+    1205,
+    92
+   ],
+   "tap": [
+    1105,
+    75
+   ]
+  },
+  {
+   "type": "media",
+   "d": 3.0,
+   "img": "cena.jpg",
+   "z0": 1.0,
+   "z1": 1.1,
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "cap": "Natal vendendo",
+   "sub": "sem pagar site"
+  },
+  {
+   "type": "cta",
+   "d": 5.0,
+   "flash": true
+  }
+ ]
+}

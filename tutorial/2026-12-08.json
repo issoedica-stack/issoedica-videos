@@ -1,0 +1,82 @@
+{
+ "data": "2026-12-08",
+ "video": "2026-12-08.mp4",
+ "capa": "2026-12-08.capa.jpg",
+ "miniatura_youtube": "2026-12-08.yt.jpg",
+ "miniatura_texto": {
+  "contexto": "Cardápio natalino",
+  "promessa": "PEDIDO NO ZAP",
+  "cor": "verde"
+ },
+ "tema": "editorial",
+ "musica_estilo": "deep house melódico (trilha de reserva motor/trilhas/deep-house-melodico-2026-11-19.mp3)",
+ "ferramenta": "Gemini",
+ "palavra_chave": "CARDAPIO",
+ "link": "https://gemini.google.com",
+ "botao": "Abrir o Gemini",
+ "oferta": "Raio-X",
+ "gancho": "Para de mandar print de cardápio no WhatsApp neste Natal.",
+ "gancho_formato": 3,
+ "narracao_embutida": true,
+ "voz": {
+  "provedor": "nenhum (ElevenLabs bloqueado por pagamento: failed or incomplete payment)",
+  "voice_id": "uWkCxjyU0RSbwgIGZ1dy",
+  "modelo": "eleven_v4"
+ },
+ "cenas_ia": {
+  "imagem": "Gemini Criar imagem 9:16: balcão de doceria natalina com panetone e celular (cena final) e fundo da miniatura (panetone + celular holográfico)",
+  "video": "sem cota: assinatura Google AI Pro encerrada, Criar vídeo bloqueado",
+  "musica": "sem cota: Criar música indisponível sem o Pro; trilha de reserva deep house melódico"
+ },
+ "pauta_origem": {
+  "autor": "@simpleas.off",
+  "link": "https://www.instagram.com/reel/Df2pJz5CUOY/",
+  "views": 1074354,
+  "obs": "PAUTA INT Canva animação de Natal; a IA nova do Canva (Cora, fase alfa) falhou 2 vezes, refeita com o Gemini: cardápio de Natal com botão de encomenda no WhatsApp. PAUTAS de 08/12 (atalhos do Windows, site de fotografia) não são de IA."
+ },
+ "narracao": [
+  {
+   "inicio": 0,
+   "texto": "Para de mandar print de cardápio no WhatsApp neste Natal. O resultado:"
+  },
+  {
+   "inicio": 3.4,
+   "texto": "Preço e botão de encomenda em cada item"
+  },
+  {
+   "inicio": 6.4,
+   "texto": "1. Abre o Gemini (grátis no navegador)"
+  },
+  {
+   "inicio": 9.2,
+   "texto": "2. Lista seus produtos e preços e pede o cardápio de Natal"
+  },
+  {
+   "inicio": 14.6,
+   "texto": "Pronto em segundos, com neve caindo"
+  },
+  {
+   "inicio": 17.6,
+   "texto": "3. Põe o WhatsApp da loja: o pedido chega escrito"
+  },
+  {
+   "inicio": 20.8,
+   "texto": "Compartilha o link e manda pros clientes"
+  },
+  {
+   "inicio": 23.6,
+   "texto": "Natal vendendo, sem pagar site"
+  },
+  {
+   "inicio": 26.6,
+   "texto": "Comenta CARDAPIO que eu te mando o prompt no direct"
+  }
+ ],
+ "mensagem_dm": "Aqui está o prompt do cardápio de Natal com botão de pedido 🎄\n\n1) Abra o Gemini (grátis): https://gemini.google.com\n2) Cole trocando pelos SEUS produtos:\n\"Cria uma página de cardápio de Natal da minha [tipo de negócio] [nome da loja], pronta pra mandar no WhatsApp: [produto 1] R$ [preço], [produto 2] R$ [preço], [produto 3] R$ [preço] e [produto 4] R$ [preço]. Vermelho e dourado, neve caindo e um botão Encomendar pelo WhatsApp em cada item, com a mensagem já escrita.\"\n3) Clique em \"Configurar WhatsApp\", coloque o número da loja e depois em Compartilhar para gerar o link e mandar pros clientes.\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_instagram": "Seu cliente pede panetone e você responde com print de cardápio?\n\nCom 1 frase no Gemini você tem uma página de Natal com os seus produtos, preços e um botão de encomenda em cada item.\nO pedido já chega escrito no WhatsApp da loja, é só confirmar.\n\n💬 Comenta CARDAPIO que eu te mando o prompt pronto no direct\n\n#issoedica #gemini #natal #confeitaria #iaparanegocios",
+ "titulo_youtube": "Cardápio de Natal com botão de pedido no WhatsApp (Gemini) #shorts",
+ "descricao_youtube": "Como criar no Gemini, de graça, uma página de cardápio de Natal com botão de encomenda pelo WhatsApp em cada produto.\n\nPasso a passo:\n1. Abra o Gemini no navegador\n2. Cole o prompt com seus produtos e preços\n3. Configure o WhatsApp da loja e compartilhe o link com os clientes\n\nPrompt:\nCria uma página de cardápio de Natal da minha [tipo de negócio] [nome da loja], pronta pra mandar no WhatsApp: [produto 1] R$ [preço], [produto 2] R$ [preço], [produto 3] R$ [preço] e [produto 4] R$ [preço]. Vermelho e dourado, neve caindo e um botão Encomendar pelo WhatsApp em cada item, com a mensagem já escrita.\n\n🔗 Gemini: https://gemini.google.com",
+ "legenda_facebook": "Cardápio de Natal com IA grátis 👇\n\nPrompt: Cria uma página de cardápio de Natal da minha [tipo de negócio] [nome da loja], pronta pra mandar no WhatsApp: [produto 1] R$ [preço], [produto 2] R$ [preço], [produto 3] R$ [preço] e [produto 4] R$ [preço]. Vermelho e dourado, neve caindo e um botão Encomendar pelo WhatsApp em cada item, com a mensagem já escrita.\n\nSiga o Isso É Dica para mais dicas de IA. Compartilhe com quem vende doce no Natal. Comente \"IA\" que eu respondo.\nGrupo VIP gratuito: https://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_tiktok": "Cardápio de Natal com botão de pedido no WhatsApp, feito no Gemini. Prompt no Instagram @issoedica #gemini #natal #ia",
+ "texto_grupo_vip": "🎄 *Cardápio de Natal com botão de pedido no WhatsApp (grátis no Gemini)*\n\n*1.* Abra o Gemini: https://gemini.google.com\n*2.* Cole o prompt trocando pelos seus produtos e preços\n*3.* Clique em \"Configurar WhatsApp\", coloque o número da loja e compartilhe o link com os clientes\n\n*Prompt:*\nCria uma página de cardápio de Natal da minha [tipo de negócio] [nome da loja], pronta pra mandar no WhatsApp: [produto 1] R$ [preço], [produto 2] R$ [preço], [produto 3] R$ [preço] e [produto 4] R$ [preço]. Vermelho e dourado, neve caindo e um botão Encomendar pelo WhatsApp em cada item, com a mensagem já escrita.\n\nO cliente clica em Encomendar e a mensagem do pedido já chega pronta no seu WhatsApp. 🍫"
+}

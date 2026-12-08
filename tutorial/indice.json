@@ -1,5 +1,14 @@
 [
  {
+  "data": "2026-12-08",
+  "ferramenta": "Gemini",
+  "palavra_chave": "CARDAPIO",
+  "link": "https://gemini.google.com",
+  "botao": "Abrir o Gemini",
+  "mensagem_dm": "Aqui está o prompt do cardápio de Natal com botão de pedido 🎄\n\n1) Abra o Gemini (grátis): https://gemini.google.com\n2) Cole trocando pelos SEUS produtos:\n\"Cria uma página de cardápio de Natal da minha [tipo de negócio] [nome da loja], pronta pra mandar no WhatsApp: [produto 1] R$ [preço], [produto 2] R$ [preço], [produto 3] R$ [preço] e [produto 4] R$ [preço]. Vermelho e dourado, neve caindo e um botão Encomendar pelo WhatsApp em cada item, com a mensagem já escrita.\"\n3) Clique em \"Configurar WhatsApp\", coloque o número da loja e depois em Compartilhar para gerar o link e mandar pros clientes.\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+  "oferta": "Raio-X"
+ },
+ {
   "data": "2026-12-07",
   "ferramenta": "ChatGPT",
   "palavra_chave": "ESTOQUE",
