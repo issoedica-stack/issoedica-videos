@@ -1,0 +1,82 @@
+{
+ "data": "2026-12-09",
+ "video": "2026-12-09.mp4",
+ "capa": "2026-12-09.capa.jpg",
+ "miniatura_youtube": "2026-12-09.yt.jpg",
+ "miniatura_texto": {
+  "contexto": "PDF no Claude",
+  "promessa": "GASTA MENOS",
+  "cor": "rosa"
+ },
+ "tema": "neon",
+ "musica_estilo": "tech house leve (trilha de reserva motor/trilhas/tech-house-leve-2026-11-12.mp3)",
+ "ferramenta": "Claude",
+ "palavra_chave": "PDF",
+ "link": "https://claude.ai",
+ "botao": "Abrir o Claude",
+ "oferta": "Raio-X",
+ "gancho": "Mandar PDF inteiro pro Claude é o jeito mais caro de usar ele.",
+ "gancho_formato": 15,
+ "narracao_embutida": true,
+ "voz": {
+  "provedor": "nenhum (ElevenLabs bloqueado por pagamento: failed or incomplete payment; vídeo só com legenda e música)",
+  "voice_id": "uWkCxjyU0RSbwgIGZ1dy",
+  "modelo": "eleven_v4"
+ },
+ "cenas_ia": {
+  "imagem": "Gemini Criar imagem 9:16: bancada de confeitaria com notebook e tabela de preços (cena final) e fundo da miniatura (pilha de PDF virando texto)",
+  "video": "sem cota: assinatura Google AI Pro encerrada, Criar vídeo indisponível",
+  "musica": "sem cota: Criar música indisponível sem o Pro; trilha de reserva tech house leve"
+ },
+ "pauta_origem": {
+  "autor": "@biswash.ai",
+  "link": "https://www.instagram.com/reel/DgkFPz8CWGH/",
+  "views": 188212,
+  "obs": "PAUTA INT 07/12 (Claude: converter PDF antes de enviar). Refeita: copiar o texto do PDF e colar no Claude, com caso de PME (tabela de preços do fornecedor fictícia). Nenhuma PAUTA INT com Semana 09/12."
+ },
+ "narracao": [
+  {
+   "inicio": 0,
+   "texto": "PDF inteiro no Claude sai caro. O resultado: ranking de aumentos do fornecedor"
+  },
+  {
+   "inicio": 3.0,
+   "texto": "PDF anexado: pesado. Texto colado: leve"
+  },
+  {
+   "inicio": 6.4,
+   "texto": "1. Abre o PDF: Ctrl+A e Ctrl+C"
+  },
+  {
+   "inicio": 9.3,
+   "texto": "2. Cola no Claude: entra como texto puro"
+  },
+  {
+   "inicio": 12.2,
+   "texto": "3. Pede o ranking (te mando o prompt)"
+  },
+  {
+   "inicio": 16.8,
+   "texto": "Top 10 aumentos em segundos"
+  },
+  {
+   "inicio": 19.8,
+   "texto": "E o que renegociar, com argumento pronto"
+  },
+  {
+   "inicio": 22.8,
+   "texto": "Custo na mão antes de fechar o pedido"
+  },
+  {
+   "inicio": 25.4,
+   "texto": "Comenta PDF que eu te mando o prompt no direct. Segue o @issoedica para mais dicas de IA"
+  }
+ ],
+ "mensagem_dm": "Aqui está o prompt 👇\n\n1) Abra o PDF do fornecedor (tabela de preços, orçamento, catálogo) e aperte Ctrl+A e depois Ctrl+C.\n2) No Claude, cole com Ctrl+V: entra como texto puro, bem mais leve do que anexar o PDF inteiro.\n3) Mande junto:\n\n\"Essa é a tabela de preços 2027 do meu fornecedor. Monta uma tabela com os 10 itens que mais subiram em %, do maior pro menor, e me diz quais 3 eu devo renegociar primeiro e o argumento pra usar com o vendedor.\"\n\nDica: se passar o volume que você compra por mês, peça o impacto em reais no ano.\n🔗 Claude: https://claude.ai\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_instagram": "Seu fornecedor mandou a tabela nova em PDF? A IA acha o aumento em segundos.\nCole o texto do PDF no Claude em vez de anexar o arquivo: fica leve e sobra limite para a análise.\nEle ranqueia o que mais subiu, diz o que renegociar primeiro e entrega o argumento para usar com o vendedor.\n💬 Comenta PDF que eu te mando o prompt completo no direct\n\n#issoedica #claudeai #inteligenciaartificial #gestaodenegocios #pme",
+ "titulo_youtube": "PDF no Claude: cole o texto e gaste menos limite #shorts",
+ "descricao_youtube": "Como analisar a tabela de preços do fornecedor no Claude sem anexar o PDF inteiro.\n\nPasso a passo:\n1) Abra o PDF e copie tudo (Ctrl+A e Ctrl+C).\n2) Cole no Claude (Ctrl+V): entra como texto puro, mais leve que o PDF anexado.\n3) Peça o ranking dos aumentos e o que renegociar.\n\nPrompt:\nEssa é a tabela de preços 2027 do meu fornecedor. Monta uma tabela com os 10 itens que mais subiram em %, do maior pro menor, e me diz quais 3 eu devo renegociar primeiro e o argumento pra usar com o vendedor.\n\n🔗 Claude: https://claude.ai",
+ "legenda_facebook": "Analisar tabela de preços do fornecedor com IA 👇\n\nCopie o texto do PDF (Ctrl+A e Ctrl+C), cole no Claude e mande:\n\"Essa é a tabela de preços 2027 do meu fornecedor. Monta uma tabela com os 10 itens que mais subiram em %, do maior pro menor, e me diz quais 3 eu devo renegociar primeiro e o argumento pra usar com o vendedor.\"\n\nSiga o Isso É Dica para mais dicas de IA. Compartilhe com quem compra de fornecedor. Comente \"IA\" que eu te ajudo. Grupo VIP: https://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_tiktok": "Cole o texto do PDF no Claude e ache o aumento do fornecedor em segundos. Prompt no Instagram @issoedica #claudeai #ia #negocios",
+ "texto_grupo_vip": "*PDF no Claude gastando menos limite* 📄\n\nAnexar o PDF inteiro pesa: o Claude lê cada página como imagem e texto. Faça assim:\n\n*1.* Abra o PDF e aperte *Ctrl+A* e *Ctrl+C*\n*2.* Cole no Claude com *Ctrl+V* (entra como texto puro)\n*3.* Mande o prompt:\n\n_\"Essa é a tabela de preços 2027 do meu fornecedor. Monta uma tabela com os 10 itens que mais subiram em %, do maior pro menor, e me diz quais 3 eu devo renegociar primeiro e o argumento pra usar com o vendedor.\"_\n\nServe para tabela de preços, orçamento, contrato e catálogo.\n🔗 https://claude.ai"
+}

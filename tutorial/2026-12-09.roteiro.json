@@ -1,0 +1,180 @@
+{
+ "titulo": "Claude: cole o texto do PDF em vez de anexar e analise a tabela do fornecedor",
+ "tema": "neon",
+ "musica": "musica.mp3",
+ "musica_db": -14,
+ "hook": [
+  [
+   "PDF",
+   "inteiro",
+   "no",
+   "Claude"
+  ],
+  [
+   "sai",
+   "caro"
+  ]
+ ],
+ "hook_hl": [
+  "caro"
+ ],
+ "cta": {
+  "pre": "Comenta",
+  "kw": "PDF",
+  "pos": "que eu te mando o prompt\nno direct\nSegue o @issoedica para\nmais dicas de IA"
+ },
+ "scenes": [
+  {
+   "d": 3.0,
+   "imgs": [
+    "s_result.jpg"
+   ],
+   "b0": [
+    265,
+    180,
+    1015,
+    575
+   ],
+   "b1": [
+    268,
+    330,
+    1015,
+    470
+   ],
+   "stamp": "O RESULTADO",
+   "flash": true
+  },
+  {
+   "type": "compare",
+   "d": 3.4,
+   "a_label": "PDF anexado",
+   "a": "PESADO",
+   "b_label": "Texto colado",
+   "b": "LEVE"
+  },
+  {
+   "type": "media",
+   "d": 2.9,
+   "img": "pdf_p1.png",
+   "z0": 1.0,
+   "z1": 1.12,
+   "focus": [
+    0.45,
+    0.3
+   ],
+   "cap": "1. Abre o PDF",
+   "sub": "Ctrl+A e Ctrl+C"
+  },
+  {
+   "d": 2.9,
+   "imgs": [
+    "s_colado.jpg"
+   ],
+   "b0": [
+    300,
+    240,
+    980,
+    570
+   ],
+   "b1": [
+    315,
+    310,
+    660,
+    455
+   ],
+   "cap": "2. Cola no Claude",
+   "sub": "entra como texto puro",
+   "hl": [
+    325,
+    327,
+    443,
+    445
+   ],
+   "tap": [
+    384,
+    385
+   ]
+  },
+  {
+   "type": "prompt",
+   "d": 4.6,
+   "app": "claude.ai",
+   "text": "Essa é a tabela de preços 2027 do meu fornecedor. Monta uma tabela com os 10 itens que mais subiram em %, do maior pro menor, e me diz quais 3 eu devo renegociar primeiro e o argumento pra usar com o vendedor.",
+   "tap": true,
+   "cap": "3. Pede o ranking",
+   "sub": "(te mando o prompt)"
+  },
+  {
+   "d": 3.0,
+   "imgs": [
+    "s_result.jpg"
+   ],
+   "b0": [
+    260,
+    320,
+    1020,
+    575
+   ],
+   "b1": [
+    268,
+    355,
+    1015,
+    450
+   ],
+   "cap": "Top 10 aumentos",
+   "sub": "em segundos",
+   "hl": [
+    270,
+    390,
+    1010,
+    425
+   ],
+   "flash": true,
+   "ding": 0.5
+  },
+  {
+   "d": 3.0,
+   "imgs": [
+    "s_reneg.jpg"
+   ],
+   "b0": [
+    250,
+    40,
+    1030,
+    600
+   ],
+   "b1": [
+    268,
+    345,
+    945,
+    515
+   ],
+   "cap": "E o que renegociar",
+   "sub": "com argumento pronto",
+   "hl": [
+    305,
+    447,
+    935,
+    510
+   ]
+  },
+  {
+   "type": "media",
+   "d": 2.6,
+   "img": "cena.jpg",
+   "z0": 1.0,
+   "z1": 1.1,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "cap": "Custo na mão",
+   "sub": "antes de fechar o pedido"
+  },
+  {
+   "type": "cta",
+   "d": 5.0,
+   "flash": true
+  }
+ ]
+}
