@@ -1,0 +1,86 @@
+{
+ "data": "2026-12-10",
+ "video": "2026-12-10.mp4",
+ "capa": "2026-12-10.capa.jpg",
+ "miniatura_youtube": "2026-12-10.yt.jpg",
+ "miniatura_texto": {
+  "contexto": "Novo preço",
+  "promessa": "MESMA ARTE",
+  "cor": "ciano"
+ },
+ "tema": "oceano",
+ "musica_estilo": "funk melódico leve com piano e sininhos natalinos, 124 bpm",
+ "ferramenta": "Gemini",
+ "palavra_chave": "ARTE",
+ "link": "https://gemini.google.com/images",
+ "botao": "Abrir o Gemini",
+ "oferta": "Raio-X",
+ "gancho": "Mudou o preço? A arte fica.",
+ "gancho_formato": 2,
+ "narracao_embutida": true,
+ "voz": {
+  "provedor": "nenhum (ElevenLabs bloqueado por pagamento: failed or incomplete payment; vídeo só com legenda e música)",
+  "voice_id": "uWkCxjyU0RSbwgIGZ1dy",
+  "modelo": "eleven_v4"
+ },
+ "cenas_ia": {
+  "imagem": "Gemini Nano Banana 3, 9:16: arte do panetone (antes, preço editado, objeto trocado) e fundo da miniatura (etiqueta vermelha com cursor)",
+  "video": "indisponível: Criar vídeo bloqueado na conta gratuita",
+  "musica": "Gemini Criar música (instrumental, faixa December Street Market)"
+ },
+ "pauta_origem": {
+  "autor": "Google (lançamento Nano Banana 3, 08/12/2026)",
+  "link": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+  "views": null,
+  "obs": "Plano B. Nenhuma PAUTA INT com Semana 10/12; a pendente de 09/12 (site com 540 ferramentas) não tem o nome do site confirmado. 2ª fonte: testingcatalog.com."
+ },
+ "narracao": [
+  {
+   "inicio": 0,
+   "texto": "Mudou o preço? A arte fica. Antes: R$ 49,90"
+  },
+  {
+   "inicio": 1.7,
+   "texto": "Só o preço: R$ 39,90"
+  },
+  {
+   "inicio": 4.0,
+   "texto": "1. Pede a sua arte no Gemini, em Imagens (grátis)"
+  },
+  {
+   "inicio": 7.3,
+   "texto": "2. Toca em Editar, em cima da imagem"
+  },
+  {
+   "inicio": 9.8,
+   "texto": "Depois, Selecionar: ele separa cada objeto"
+  },
+  {
+   "inicio": 13.0,
+   "texto": "Toca no preço e escreve o novo valor"
+  },
+  {
+   "inicio": 16.4,
+   "texto": "Só o preço mudou, o resto ficou igual"
+  },
+  {
+   "inicio": 18.8,
+   "texto": "3. Troca um objeto: a xícara vira presente"
+  },
+  {
+   "inicio": 21.7,
+   "texto": "Promoção nova sem começar do zero"
+  },
+  {
+   "inicio": 24.3,
+   "texto": "Comenta ARTE que eu te mando o prompt no direct. Segue o @issoedica para mais dicas de IA"
+  }
+ ],
+ "mensagem_dm": "Aqui está o prompt 👇\n\n1) Abra o Gemini em Imagens, escolha 9:16 e mande:\n\"Cria uma arte vertical 9:16 de promoção para [SEU NEGÓCIO]. [SEU PRODUTO] grande no centro, [1 objeto de apoio] ao lado, fundo [COR] com clima de [DATA ou ESTAÇÃO]. Texto no topo: [NOME DO PRODUTO]. Embaixo, uma etiqueta com o preço R$ [VALOR]. Visual de anúncio profissional, sem mais nenhum texto.\"\n\n2) Passe o mouse na imagem > Editar > Selecionar. Toque no preço, escreva o novo valor e envie.\n\n3) Para trocar um objeto, toque nele e descreva o que entra no lugar.\n\nDica: confira preço e textos antes de postar.\n🔗 Gemini: https://gemini.google.com/images\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_instagram": "Baixou o preço do panetone? Edite a etiqueta e poste a mesma arte em minutos.\nO novo editor do Gemini separa cada objeto da imagem: você toca no preço, escreve o valor e o resto continua igual.\nServe para cardápio, vitrine e promoção de fim de ano, sem recomeçar a arte a cada mudança.\n💬 Comenta ARTE que eu te mando o prompt completo no direct\n\n#issoedica #gemini #nanobanana #marketingdigital #pequenosnegocios",
+ "titulo_youtube": "Edite só o preço da sua arte no Gemini (Nano Banana 3) #shorts",
+ "descricao_youtube": "Como mudar só o preço ou um objeto de uma arte de promoção no Gemini, com o Nano Banana 3, sem refazer a imagem.\n\nPasso a passo:\n1) No Gemini, abra Imagens e peça a sua arte.\n2) Toque em Editar e depois em Selecionar. Toque no preço e escreva o novo valor.\n3) Para trocar um objeto, toque nele e descreva o que entra no lugar.\n\nPrompt:\nCria uma arte vertical 9:16 de promoção para [SEU NEGÓCIO]. [SEU PRODUTO] grande no centro, [1 objeto de apoio] ao lado, fundo [COR] com clima de [DATA ou ESTAÇÃO]. Texto no topo: [NOME DO PRODUTO]. Embaixo, uma etiqueta com o preço R$ [VALOR]. Visual de anúncio profissional, sem mais nenhum texto.\n\nFunciona na conta gratuita, com limite de uso. Confira os textos antes de postar.\n\n🔗 Gemini: https://gemini.google.com/images",
+ "legenda_facebook": "Editar arte de promoção com IA no Gemini 👇\n\nPeça a arte em Imagens, toque em Editar > Selecionar, toque no preço e escreva o novo valor. Prompt:\n\"Cria uma arte vertical 9:16 de promoção para [SEU NEGÓCIO]. [SEU PRODUTO] grande no centro, [1 objeto de apoio] ao lado, fundo [COR] com clima de [DATA ou ESTAÇÃO]. Texto no topo: [NOME DO PRODUTO]. Embaixo, uma etiqueta com o preço R$ [VALOR]. Visual de anúncio profissional, sem mais nenhum texto.\"\n\nSiga o Isso É Dica para mais dicas de IA. Compartilhe com quem vive refazendo arte de promoção. Comente \"IA\" que eu te ajudo. Grupo VIP: https://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+ "legenda_tiktok": "Mude só o preço da arte no Gemini, sem refazer a imagem. Prompt no Instagram @issoedica #gemini #ia #negocios",
+ "texto_grupo_vip": "*Mude só o preço da sua arte, sem refazer a imagem* 🏷️\n\nO Gemini ganhou um editor novo (Nano Banana 3) que separa cada objeto da imagem.\n\n*1.* Abra o Gemini em *Imagens* e peça a sua arte\n*2.* Toque em *Editar* > *Selecionar*, toque no preço e escreva o novo valor\n*3.* Quer trocar um objeto? Toque nele e descreva o que entra no lugar\n\n*Prompt:*\n_\"Cria uma arte vertical 9:16 de promoção para [SEU NEGÓCIO]. [SEU PRODUTO] grande no centro, [1 objeto de apoio] ao lado, fundo [COR] com clima de [DATA ou ESTAÇÃO]. Texto no topo: [NOME DO PRODUTO]. Embaixo, uma etiqueta com o preço R$ [VALOR]. Visual de anúncio profissional, sem mais nenhum texto.\"_\n\nFunciona na conta gratuita, com limite de uso. Confira os textos antes de postar.\n🔗 https://gemini.google.com/images"
+}

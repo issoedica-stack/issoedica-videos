@@ -1,0 +1,234 @@
+{
+ "titulo": "Gemini (Nano Banana 3): muda só o preço da arte com Editar > Selecionar",
+ "tema": "oceano",
+ "musica": "musica.mp3",
+ "musica_db": -14,
+ "hook": [
+  [
+   "Mudou",
+   "o",
+   "preço?"
+  ],
+  [
+   "A",
+   "arte",
+   "fica"
+  ]
+ ],
+ "hook_hl": [
+  "fica"
+ ],
+ "cta": {
+  "pre": "Comenta",
+  "kw": "ARTE",
+  "pos": "que eu te mando o prompt\nno direct\nSegue o @issoedica para\nmais dicas de IA"
+ },
+ "scenes": [
+  {
+   "type": "media",
+   "d": 1.7,
+   "img": "antes_zoom.jpg",
+   "z0": 1.0,
+   "z1": 1.05,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "stamp": "ANTES",
+   "grad": false
+  },
+  {
+   "type": "media",
+   "d": 2.3,
+   "img": "meio_zoom.jpg",
+   "z0": 1.05,
+   "z1": 1.0,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "stamp": "SÓ O PREÇO",
+   "flash": true,
+   "ding": 0.3,
+   "grad": false
+  },
+  {
+   "d": 3.3,
+   "imgs": [
+    "s_prompt.jpg"
+   ],
+   "b0": [
+    300,
+    330,
+    1030,
+    650
+   ],
+   "b1": [
+    340,
+    375,
+    992,
+    545
+   ],
+   "cap": "1. Pede a sua arte",
+   "sub": "Gemini, em Imagens (grátis)",
+   "tap": [
+    963,
+    561
+   ]
+  },
+  {
+   "d": 2.5,
+   "imgs": [
+    "s_editar.jpg"
+   ],
+   "b0": [
+    280,
+    200,
+    900,
+    600
+   ],
+   "b1": [
+    300,
+    255,
+    560,
+    470
+   ],
+   "cap": "2. Toca em Editar",
+   "sub": "em cima da imagem",
+   "hl": [
+    338,
+    275,
+    404,
+    313
+   ],
+   "tap": [
+    371,
+    294
+   ]
+  },
+  {
+   "d": 3.2,
+   "imgs": [
+    "s_select.jpg"
+   ],
+   "b0": [
+    20,
+    60,
+    800,
+    600
+   ],
+   "b1": [
+    85,
+    80,
+    795,
+    590
+   ],
+   "cap": "Depois, Selecionar",
+   "sub": "ele separa cada objeto",
+   "hl": [
+    96,
+    412,
+    457,
+    496
+   ]
+  },
+  {
+   "d": 3.4,
+   "imgs": [
+    "s_preco.jpg",
+    "s_preco2.jpg"
+   ],
+   "b0": [
+    20,
+    80,
+    800,
+    600
+   ],
+   "b1": [
+    90,
+    90,
+    470,
+    370
+   ],
+   "cap": "Toca no preço",
+   "sub": "e escreve o novo valor",
+   "hl": [
+    100,
+    276,
+    455,
+    358
+   ],
+   "tap": [
+    425,
+    328
+   ]
+  },
+  {
+   "type": "media",
+   "d": 2.4,
+   "img": "meio_card.jpg",
+   "z0": 1.04,
+   "z1": 1.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cap": "Só o preço mudou",
+   "sub": "o resto ficou igual",
+   "flash": true,
+   "ding": 0.4,
+   "grad": false
+  },
+  {
+   "d": 2.9,
+   "imgs": [
+    "s_cx.jpg"
+   ],
+   "b0": [
+    80,
+    80,
+    800,
+    600
+   ],
+   "b1": [
+    90,
+    90,
+    790,
+    560
+   ],
+   "cap": "3. Troca um objeto",
+   "sub": "a xícara vira presente",
+   "hl": [
+    677,
+    400,
+    783,
+    490
+   ],
+   "tap": [
+    425,
+    328
+   ]
+  },
+  {
+   "type": "media",
+   "d": 2.6,
+   "img": "depois_card.jpg",
+   "z0": 1.0,
+   "z1": 1.04,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cap": "Promoção nova",
+   "sub": "sem começar do zero",
+   "flash": true,
+   "ding": 0.4,
+   "grad": false
+  },
+  {
+   "type": "cta",
+   "d": 4.8,
+   "flash": true
+  }
+ ]
+}

@@ -1,5 +1,14 @@
 [
  {
+  "data": "2026-12-10",
+  "ferramenta": "Gemini",
+  "palavra_chave": "ARTE",
+  "link": "https://gemini.google.com/images",
+  "botao": "Abrir o Gemini",
+  "mensagem_dm": "Aqui está o prompt 👇\n\n1) Abra o Gemini em Imagens, escolha 9:16 e mande:\n\"Cria uma arte vertical 9:16 de promoção para [SEU NEGÓCIO]. [SEU PRODUTO] grande no centro, [1 objeto de apoio] ao lado, fundo [COR] com clima de [DATA ou ESTAÇÃO]. Texto no topo: [NOME DO PRODUTO]. Embaixo, uma etiqueta com o preço R$ [VALOR]. Visual de anúncio profissional, sem mais nenhum texto.\"\n\n2) Passe o mouse na imagem > Editar > Selecionar. Toque no preço, escreva o novo valor e envie.\n\n3) Para trocar um objeto, toque nele e descreva o que entra no lugar.\n\nDica: confira preço e textos antes de postar.\n🔗 Gemini: https://gemini.google.com/images\n\n👇 Todo dia 1 ferramenta de IA nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4",
+  "oferta": "Raio-X"
+ },
+ {
   "data": "2026-12-09",
   "ferramenta": "Claude",
   "palavra_chave": "PDF",
@@ -258,15 +267,6 @@
   "link": "https://gemini.google.com",
   "botao": "Abrir Gemini",
   "mensagem_dm": "Aqui está o prompt do atendente do vídeo (Gemini grátis):\n\nVocê é meu atendente. Quando eu colar a mensagem de um cliente, responda em até 4 linhas, simpático e direto, quebre a objeção e termine com uma pergunta que leve ao fechamento. Meu negócio: [seu negócio e preço].\n\nPasso a passo:\n1. Abre o Gemini e clica em Personalizar > Habilidades > Criar\n2. Cola o prompt acima como instrução da habilidade (ou cola direto no chat)\n3. Sempre que um cliente disser \"tá caro\", cola a mensagem dele e pronto\n\nLink: https://gemini.google.com",
-  "oferta": "Raio-X"
- },
- {
-  "data": "2026-10-21",
-  "ferramenta": "Gemini Notebook",
-  "palavra_chave": "PROMPT",
-  "link": "https://notebooklm.google.com",
-  "botao": "Abrir Notebook",
-  "mensagem_dm": "Aqui está o prompt do vídeo, é só colar no chat do Gemini Notebook (grátis):\n\nCrie uma apresentação de 8 slides com base nas minhas fontes para vender meu serviço a um cliente novo. Comece com a dor dele, mostre a solução, 3 provas e termine com a oferta.\n\nPasso a passo:\n1. Abre o Gemini Notebook e cria um caderno\n2. Sobe seu PDF, site ou apresentação antiga como fonte\n3. Cola o prompt no chat\n4. Liga o botão Revisar, ajusta o roteiro e clica em Prosseguir\n\nLink: https://notebooklm.google.com",
   "oferta": "Raio-X"
  }
 ]
