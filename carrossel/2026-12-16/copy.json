@@ -1,0 +1,32 @@
+{
+ "slides": [
+  {
+   "kind": "hook",
+   "title": "Fórmula de planilha sem decorar nada",
+   "body": "Você descreve, a IA escreve a fórmula pronta"
+  },
+  {
+   "kind": "point",
+   "title": "Descreva suas colunas",
+   "body": "Diga à IA o que tem em cada coluna. Ex.: \"A tem nomes, B tem valores, C tem datas\"."
+  },
+  {
+   "kind": "point",
+   "title": "Peça o resultado",
+   "body": "Prompt: \"Crie a fórmula do Google Sheets que soma B só quando C for deste mês\"."
+  },
+  {
+   "kind": "point",
+   "title": "Cole e corrija com a IA",
+   "body": "Cole na célula. Se der erro, mande a mensagem de erro para a IA e peça a correção."
+  },
+  {
+   "kind": "cta",
+   "title": "Qual planilha te dá mais trabalho?",
+   "body": "Me conta aqui que eu te ajudo a montar a fórmula"
+  }
+ ],
+ "legenda": "Perde tempo caçando fórmula no Google toda vez que abre uma planilha? 😩\n\nA IA resolve isso em 3 passos:\n1️⃣ Descreva o que tem em cada coluna\n2️⃣ Peça o resultado que você quer, em português mesmo\n3️⃣ Cole a fórmula e, se der erro, mande o erro de volta pra IA corrigir\n\nFunciona no ChatGPT, no Gemini ou no Claude, e serve para Excel e Google Sheets.\n\n💬 Comenta IA que eu te mando o Kit de IA Grátis + o grupo VIP no direct\n👇 Entra no grupo VIP gratuito: https://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4\n🔖 Salva esse post\n\n#issoedica #IA #InteligenciaArtificial #produtividade #planilha #Excel #GoogleSheets #ChatGPT #dicasdeIA #empreendedorismo",
+ "legenda_facebook": "Fórmula de planilha pronta com IA, sem precisar decorar nada 👇\n\n1. Descreva para a IA o que tem em cada coluna (nomes, valores, datas).\n2. Peça o resultado em português: \"crie a fórmula do Google Sheets que soma a coluna B só quando a data da coluna C for deste mês\".\n3. Cole a fórmula na célula. Se aparecer erro, envie a mensagem de erro para a IA e peça a correção.\n\nFunciona no ChatGPT, no Gemini e no Claude, tanto para Excel quanto para Google Sheets.\n\n✅ Siga a página Isso É Dica: todo dia uma ferramenta de inteligência artificial que facilita sua vida e seu negócio.\n🔁 Compartilhe com aquele colega que controla o financeiro ou o estoque na planilha.\n💬 Comente \"IA\" se você quer mais atalhos de planilha com inteligência artificial.\n👉 Grupo VIP gratuito no WhatsApp (com Kit de IA Grátis): https://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4\n\n#issoedica #InteligenciaArtificial #Excel #GoogleSheets #produtividade",
+ "dateslug": "2026-12-16"
+}
