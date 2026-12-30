@@ -1,0 +1,12 @@
+{
+ "data": "2026-12-30",
+ "video": "2026-12-30.mp4",
+ "titulo_youtube": "TinyASR do Telegram: transcreva áudio grátis no navegador #shorts",
+ "legenda_post": "Áudio de 5 minutos, reunião gravada, aula: dá para ler tudo em vez de ouvir.\n\nO Telegram abriu o TinyASR, uma IA que transforma fala em texto dentro do seu próprio aparelho. Ele saiu em dezembro e ganhou destaque nesta semana. São 75 idiomas, com português incluído.\nPara testar: abra a página de demonstração no navegador, escolha português e grave a voz, ou solte um arquivo de áudio ou vídeo na tela. No primeiro uso ele baixa um modelo de uns 32 MB.\nA página está em inglês e a transcrição pode errar, então revise nomes e números antes de usar.\nIdeia prática: transcreva um áudio seu e peça a uma IA para virar legenda, e-mail ou roteiro.\n\n👇 Todo dia uma ferramenta nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4\n\nComenta IA que eu te mando o link no direct\nSalva esse vídeo 🔖\n\n#issoedica #IA #InteligenciaArtificial #TinyASR #Telegram #Transcricao #AudioEmTexto #IAGratis #Produtividade #FerramentasDeIA",
+ "tema": "TinyASR transcreve áudio no navegador",
+ "fontes": [
+  "https://github.com/dkaraush/tinyasr",
+  "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+  "https://www.testingcatalog.com/telegrams-tinyasr-is-now-trending-on-hugging-face/"
+ ]
+}
