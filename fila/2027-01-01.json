@@ -1,0 +1,12 @@
+{
+ "data": "2027-01-01",
+ "video": "2027-01-01.mp4",
+ "titulo_youtube": "Qwen-Image-3.5: IA promete 100 edições na mesma foto #shorts",
+ "legenda_post": "Você pede um ajuste na foto, depois outro, e no quinto o rosto já é de outra pessoa. Conhece?\n\nA Alibaba lançou em 30 de dezembro o Qwen-Image-3.5, uma IA que cria e edita imagens por conversa. A empresa diz que ela mantém os detalhes mesmo depois de 100 edições. Também aceita até 10 fotos de referência e gera imagem com fundo transparente.\nPara testar: crie uma conta no Alibaba Cloud Model Studio, escolha a região de Singapura e procure por qwen-image-3.5. Peça uma mudança por vez, tipo \"troque só o fundo por uma parede branca\".\nA cota grátis é de 10 imagens em 90 dias, somando as que você envia e as que ela gera. Depois disso é pago por imagem. O site é em inglês e voltado para desenvolvedores, então confira os preços antes de passar da cota.\n\n👇 Todo dia uma ferramenta nova no grupo VIP gratuito:\nhttps://chat.whatsapp.com/FFo2sGke1MsEAz6sqhnvC4\n\nComenta IA que eu te mando o link no direct\nSalva esse vídeo 🔖\n\n#issoedica #IA #InteligenciaArtificial #Qwen #QwenImage #Alibaba #EdicaoDeFoto #ImagemComIA #FotoDeProduto #FerramentasDeIA",
+ "tema": "Qwen-Image-3.5 edita fotos por conversa",
+ "fontes": [
+  "https://qwen.ai/blog?id=qwen-image-3.5",
+  "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+  "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+ ]
+}
